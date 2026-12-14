@@ -142,7 +142,7 @@ PLACE = {
  'how-to-visit-buda-castle': [(2, 'north'), (5, 'arch')],
  'things-to-see-in-buda-castle': [],
  'buda-castle-guided-vs-self-guided-tour': [(3, 'bastion'), (5, 'stephen')],
- 'best-time-to-visit-buda-castle': [(2, 'sunset'), (4, 'view')],
+ 'best-time-to-visit-buda-castle': [(2, 'sunset'), (5, 'view')],
  'how-to-get-to-buda-castle': [(3, 'funi_t'), (4, 'palace')],
 }
 SEE_SLUG = 'things-to-see-in-buda-castle'

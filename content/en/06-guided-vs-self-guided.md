@@ -113,7 +113,7 @@ Some visitors take a live guided tour of something specific — the Hospital in 
 
 ## Practical tips
 
-- Whatever you choose, start before 10:00 or after 16:00.
+- Whatever you choose, start before 10:00 or after 17:00.
 - For a live tour, read what the price includes before you book.
 - For the audio walk, download it on Wi-Fi and bring earbuds.
 - Wear flat shoes: cobbles and steps either way.

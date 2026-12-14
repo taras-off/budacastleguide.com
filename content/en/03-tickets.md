@@ -16,7 +16,7 @@ verified: "Prices and hours checked December 2026"
 
 This page sorts it out: what is free, what costs money, how much, when it is open and which tickets are worth buying.
 
-*All prices are adult prices in Hungarian forints, checked in December 2026 against the official websites. Euro amounts are rough guides only.*
+*All prices are adult prices in Hungarian forints, checked in December 2026 against the official websites linked on this page.*
 
 ---
 
@@ -118,13 +118,13 @@ Our view: the inside of Matthias Church is the one ticket nearly everyone is gla
 
 ## How to buy: online or on the spot
 
-**Matthias Church and tower:** on the church's own website, matyas-templom.hu, or at the ticket office opposite the church. Buying the church ticket online makes sense because it is valid all year: you can walk in at whatever moment the queue is shortest. Tower slots are limited, so book them a day or two ahead in high season.
+**Matthias Church and tower:** on the church's own website, [matyas-templom.hu](https://matyas-templom.hu/en/buy-tickets/), or at the ticket office opposite the church. Buying the church ticket online makes sense because it is valid all year: you can walk in at whatever moment the queue is shortest. Tower slots are limited, so book them a day or two ahead in high season.
 
 **Fisherman's Bastion:** at the kiosk, by card. There is nothing to book.
 
-**Funicular:** at the lower or upper station.
+**Funicular:** at the lower or upper station; fares and maintenance days are on the [BKV funicular page](https://bkv.hu/en/content/buda_castle_funicular).
 
-**Museums and the Hospital in the Rock:** on their official websites or at the door.
+**Museums and the Hospital in the Rock:** on their official websites — the [Hungarian National Gallery](https://mng.hu/en/), the [Budapest History Museum](https://btm.hu/en/information-for-your-visit/) and the [Hospital in the Rock](https://sziklakorhaz.eu/en/information) — or at the door.
 
 Resellers also sell Matthias Church entry, usually bundled with a guided walk. That is a different product — a guided tour that includes the church — and it costs more than the ticket alone.
 
