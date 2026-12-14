@@ -20,7 +20,7 @@ SKU = 'budapestt1'
 TODAY = '2026-12-14'
 SITE_NAME = 'Buda Castle Guide'
 HERO = ('palace-chain-bridge-768.webp', 'palace-chain-bridge-1536.webp')
-PRODUCT_IMG = 'castle-hill-aerial-1024.webp'
+PRODUCT_IMG = 'app-bastion-1024.webp'
 
 ALL_LANGS = ['en', 'es', 'fr', 'de', 'it', 'pl', 'ru']   # guide exists in these 7 (no PT)
 LANGS = [l for l in ALL_LANGS if os.path.isdir(os.path.join(ROOT, 'content', l))]
@@ -66,18 +66,19 @@ T = {
    pv_h='Hear the guide before you go', pv_p='About a minute from the start of the walk — the same voice that takes you from the Vienna Gate to the Chain Bridge.',
    in_h='What Is This Tour?', in_p='A self-guided audio tour you play on your phone as you walk. An offline GPS map shows where you are, and you start each story yourself when you reach the spot — so you keep your eyes on the castle, not on a screen. Buy once, use offline, keep it for a year.',
    d_h="Stories You'll Hear on the Walk", d_p='A few of the places and stories on the route. Tap a card to read more about the place; the full route unfolds in the audio guide as you walk.',
-   d=[('castle-hill-aerial-800.webp','A town on a ridge','Why a king fortified this hill after the Mongol invasion — and how often it has been rebuilt since.'),
-      ('matthias-church-800.webp','Matthias Church and the raven','Why a raven holding a ring sits on a church spire and on a king\'s coat of arms.'),
-      ('bastion-couple-800.webp','Fisherman\'s Bastion','A lookout built for a thousand-year anniversary, and the fishermen it is named after.'),
-      ('parliament-view-800.webp','The view across the Danube','How Buda, Pest and Óbuda became one city — later than most people think.'),
-      ('palace-chain-bridge-800.webp','The Royal Palace and the Chain Bridge','A palace destroyed and rebuilt, a bronze bird, and the bridge that joined two cities.')],
+   d=[('vienna-gate-720.webp','The Vienna Gate','Where the walk begins — and why a Hungarian saying compares a loud mouth to this gate.'),
+      ('zsolnay-roof-800.webp','Matthias Church and the raven','Why a raven holding a ring sits on a church spire and on a king\'s coat of arms.'),
+      ('bastion-arch-800.webp','Fisherman\'s Bastion','A lookout built for a thousand-year anniversary, and the fishermen it is named after.'),
+      ('hadik-720.webp','The hussar and his horse','The general who took Berlin for a day — and why students rub his horse before exams.'),
+      ('turul-800.webp','The Turul','The mythical bird of the Hungarian founding legend, wings spread over the palace gate.'),
+      ('funicular-bridge-720.webp','The Chain Bridge view','Where the walk ends: the funicular, the bridge and a legend about stone lions.')],
    how_h='How the Audio Tour Works', how=[('Buy the guide','One payment, instant access. No subscription.'),('Download the app','Get the TouringBee app on iOS or Android and download the tour on Wi-Fi.'),('Start at the Vienna Gate','Open the guide at the north end of the hill, follow the offline map and start each story yourself.'),('Pause & resume','Go at your own pace, stop for Matthias Church or a coffee, and pick up where you left off.')],
    how_btn='Get the Audio Guide',
    pa_h='Book Tickets & Extras', pa_p='Want to go inside, or add something the audio walk doesn\'t cover? These are the partners we use.',
-   pa=[('Tiqets','Matthias Church tickets','Entry to the painted interior of the coronation church · mobile ticket',TIQ_CHURCH.format(l='en'),'matthias-church-800.webp','Book on Tiqets →'),
-       ('GetYourGuide','Caves under Castle Hill','Guided tours of the cave system beneath the district — a different side of the hill',GYG_CAVES,'castle-hill-aerial-800.webp','See cave tours →'),
-       ('Booking.com','Hotels in the Castle District','Wake up on the hill, or stay in Víziváros just below it',BKG_HOTELS,'palace-chain-bridge-800.webp','See hotels →')],
-   mt_h='More Audio Tours Nearby', mt=[('Budapest','The Pest side: the Parliament, the Basilica and the great boulevards, at your own pace.','https://touringbee.com/product/budapest-city-tour/','parliament-view-800.webp'),('Vienna','The Habsburg capital upriver, from the Hofburg to St Stephen\'s Cathedral.','https://touringbee.com/product/vienna-sightseeing-tour/','castle-hill-aerial-800.webp'),('Prague Castle','Another castle on a hill above a river: the palace, the cathedral and Golden Lane.','https://touringbee.com/product/prague-castle-audio-guide/','matthias-church-800.webp')],
+   pa=[('Tiqets','Matthias Church tickets','Entry to the painted interior of the coronation church · mobile ticket',TIQ_CHURCH.format(l='en'),'matthias-church-roof-800.webp','Book on Tiqets →'),
+       ('GetYourGuide','Caves under Castle Hill','Guided tours of the cave system beneath the district — a different side of the hill',GYG_CAVES,'hospital-rock-720.webp','See cave tours →'),
+       ('Booking.com','Hotels in the Castle District','Wake up on the hill, or stay in Víziváros just below it',BKG_HOTELS,'northern-streets-800.webp','See hotels →')],
+   mt_h='More Audio Tours Nearby', mt=[('Budapest','The Pest side: the Parliament, the Basilica and the great boulevards, at your own pace.','https://touringbee.com/product/budapest-city-tour/','parliament-view-800.webp'),('Vienna','The Habsburg capital upriver, from the Hofburg to St Stephen\'s Cathedral.','https://touringbee.com/product/vienna-sightseeing-tour/','palace-sunset-800.webp'),('Prague Castle','Another castle on a hill above a river: the palace, the cathedral and Golden Lane.','https://touringbee.com/product/prague-castle-audio-guide/','church-storm-800.webp')],
    mt_btn='{n} audio guide — €9.99', mt_p='Travelling on through Central Europe? The same self-guided format: GPS, offline map, stories at each stop.', mt_meta='Self-guided audio walk · GPS · offline',
    au_h='About the Author', au_p=['This guide is written by <strong>Eugene</strong>, founder of TouringBee and of the travel-content network paris10.travel. He worked as a tour guide before building TouringBee\'s self-guided audio tours, including the Buda Castle walk.','Every price, opening hour and timetable on this site is checked against the official websites of the church, the museums and the city transport company, with the season it was verified for. The aim is to leave you more confident and better prepared — and, if you want the full story on the spot, to walk it with you through the app.'],
    fi_h='Walk Buda Castle With Every Story in Your Ears', fi_p='Give Castle Hill a few unhurried hours, start at the quiet north end, and finish above the Danube with the stories of kings, hussars and rebuilders in your ears.', fi_btn='Get the Audio Tour — €9.99',
@@ -93,30 +94,60 @@ IMG = {
  'aerial':   ('castle-hill-aerial-1024.webp', 1024, 683),
  'bastion':  ('bastion-couple-1024.webp', 1024, 683),
  'view':     ('parliament-view-1024.webp', 1024, 683),
- 'church':   ('matthias-church-1024.webp', 1024, 683),
+ 'church':   ('matthias-church-roof-1024.webp', 1024, 683),
  'palace':   ('palace-chain-bridge-1024.webp', 1024, 683),
+ 'north':    ('northern-streets-1024.webp', 1024, 683),
+ 'arch':     ('bastion-arch-1024.webp', 1024, 683),
+ 'stephen':  ('saint-stephen-1024.webp', 1024, 683),
+ 'royal':    ('royal-palace-1024.webp', 1024, 683),
+ 'turul':    ('turul-1024.webp', 1024, 683),
+ 'sunset':   ('palace-sunset-1024.webp', 1024, 683),
+ 'gate_t':   ('vienna-gate-tall-540.webp', 540, 960),
+ 'street_t': ('old-street-tall-540.webp', 540, 960),
+ 'mary_t':   ('mary-magdalene-tall-540.webp', 540, 960),
+ 'trinity_t':('trinity-column-tall-540.webp', 540, 960),
+ 'hadik_t':  ('hadik-tall-540.webp', 540, 960),
+ 'rock_t':   ('hospital-rock-tall-540.webp', 540, 960),
+ 'sandor_t': ('sandor-palace-tall-540.webp', 540, 961),
+ 'fount_t':  ('matthias-fountain-tall-540.webp', 540, 960),
+ 'funi_t':   ('funicular-bridge-tall-540.webp', 540, 959),
 }
 ALT = {
  'en': {'aerial': 'Matthias Church and Fisherman\'s Bastion on Castle Hill, seen from above at sunset',
-        'bastion': 'Visitors looking out from the arches of Fisherman\'s Bastion',
+        'bastion': 'Visitors looking out from the arches of Fisherman\'s Bastion at sunset',
         'view': 'The Hungarian Parliament across the Danube, seen from Fisherman\'s Bastion',
-        'church': 'The Gothic stonework of Matthias Church against a blue sky',
-        'palace': 'The Royal Palace of Buda Castle above the Chain Bridge and the Danube'},
+        'church': 'Matthias Church with its coloured Zsolnay tile roof and Gothic spire',
+        'palace': 'The Royal Palace of Buda Castle above the Chain Bridge and the Danube',
+        'north': 'A street in the Castle District with a tiled roof and the tower of the Mary Magdalene church',
+        'arch': 'Fisherman\'s Bastion seen through a stone arch, with its turrets and stairways',
+        'stephen': 'The equestrian statue of Saint Stephen beside Fisherman\'s Bastion',
+        'royal': 'The Royal Palace of Buda Castle with its green dome and a formal garden',
+        'turul': 'The bronze Turul bird with spread wings at the Royal Palace',
+        'sunset': 'The Royal Palace on Castle Hill under a golden sunset sky',
+        'gate_t': 'The Vienna Gate at the northern entrance to the Castle District',
+        'street_t': 'An old street on Castle Hill leading to the spire of Matthias Church',
+        'mary_t': 'The Gothic tower of the Mary Magdalene church on Kapisztrán tér',
+        'trinity_t': 'The baroque Holy Trinity Column in front of Matthias Church',
+        'hadik_t': 'The equestrian statue of the hussar general András Hadik',
+        'rock_t': 'The entrance to the Hospital in the Rock museum',
+        'sandor_t': 'Sándor Palace, the office of the President of Hungary, with guards at the gate',
+        'fount_t': 'The Matthias Fountain in a courtyard of the Royal Palace',
+        'funi_t': 'The funicular track and the Chain Bridge seen from the top of Castle Hill'},
 }
 ALT.update(ALT_EXTRA)
-# images after the n-th H2 section; placed next to related text only
 PLACE = {
- '':  [(3, 'church'), (6, 'view')],                                    # pillar: after "what to see", after "when to visit"
- 'buda-castle-self-guided-walking-tour': [(2, 'bastion'), (3, 'palace')],# after "why audio", after "route"
- 'buda-castle-tickets': [(2, 'church')],                                # after "what each ticket covers"
- 'how-to-visit-buda-castle': [(2, 'aerial')],                          # after "why north to south"
- 'things-to-see-in-buda-castle': [],                                   # placed by section number below
- 'buda-castle-guided-vs-self-guided-tour': [(3, 'bastion')],
- 'best-time-to-visit-buda-castle': [(4, 'view')],                      # after "sunrise and sunset"
- 'how-to-get-to-buda-castle': [(3, 'palace')],                         # after "funicular"
+ '':  [(2, 'north'), (3, 'church'), (6, 'view'), (9, 'palace')],       # pillar: why, what to see, when, getting there
+ 'buda-castle-self-guided-walking-tour': [(1, 'aerial'), (2, 'bastion'), (3, 'royal')],
+ 'buda-castle-tickets': [(2, 'church')],
+ 'how-to-visit-buda-castle': [(2, 'north'), (5, 'arch')],
+ 'things-to-see-in-buda-castle': [],
+ 'buda-castle-guided-vs-self-guided-tour': [(3, 'bastion'), (5, 'stephen')],
+ 'best-time-to-visit-buda-castle': [(2, 'sunset'), (4, 'view')],
+ 'how-to-get-to-buda-castle': [(3, 'funi_t'), (4, 'palace')],
 }
 SEE_SLUG = 'things-to-see-in-buda-castle'
-SEE_PHOTOS = (('4', 'church'), ('6', 'bastion'), ('11', 'palace'))
+SEE_PHOTOS = (('1', 'gate_t'), ('2', 'street_t'), ('3', 'mary_t'), ('4', 'church'), ('5', 'trinity_t'), ('6', 'arch'),
+              ('7', 'stephen'), ('8', 'hadik_t'), ('9', 'rock_t'), ('10', 'sandor_t'), ('11', 'fount_t'), ('12', 'palace'))
 SELF_SLUG = 'buda-castle-self-guided-walking-tour'
 
 # ---------------------------------------------------------------- helpers
@@ -158,6 +189,11 @@ def slugify(t):
 
 def text_of(h):
     return html.unescape(re.sub(r'<[^>]+>', '', h)).strip()
+
+def fig_html(key, lang):
+    fn, w, hh = IMG[key]
+    cls = ' class="tall"' if hh > w else ''
+    return f'<figure{cls}><img src="/img/{fn}" width="{w}" height="{hh}" loading="lazy" decoding="async" alt="{ALT[lang][key]}"></figure>\n'
 
 # ---------------------------------------------------------------- body transform
 def transform(body_md, lang, slug):
@@ -214,16 +250,14 @@ def transform(body_md, lang, slug):
     parts = re.split(r'(?=<h2 id=)', h)
     for idx, key in sorted(places, reverse=True):
         if idx < len(parts):
-            fn, w, hh = IMG[key]
-            parts[idx] += f'<figure><img src="/img/{fn}" width="{w}" height="{hh}" loading="lazy" decoding="async" alt="{ALT[lang][key]}"></figure>\n'
+            parts[idx] += fig_html(key, lang)
     h = ''.join(parts)
     if slug == SEE_SLUG:
         # put photos beside the sections they show (after the section heading's text, before the next H2)
         for num, key in SEE_PHOTOS:
             mm = re.search(r'<h2 id="' + num + r'-[^"]*">', h)
             if mm:
-                fn, w, hh = IMG[key]
-                fig = f'<figure><img src="/img/{fn}" width="{w}" height="{hh}" loading="lazy" decoding="async" alt="{ALT[lang][key]}"></figure>\n'
+                fig = fig_html(key, lang)
                 endp = h.find('</p>', mm.end())
                 if endp > 0: h = h[:endp + 4] + '\n' + fig + h[endp + 4:]
     if slug:   # articles: the audio-guide block right after the introduction
@@ -260,7 +294,7 @@ def product_block(lang, uid='pc'):
 def product_card(lang):
     t = T[lang]
     return f'''<div class="tbcard" id="product">
-<img src="/img/castle-hill-aerial-800.webp" width="132" height="96" loading="lazy" alt="" class="tbthumb">
+<img src="/img/bastion-arch-800.webp" width="132" height="96" loading="lazy" alt="" class="tbthumb">
 <div><p class="tbh">{t["card_h"]}</p>
 <p>{t["card_p"]}</p>
 <p class="tbmeta">{t["card_meta"]}</p>
