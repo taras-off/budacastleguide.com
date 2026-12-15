@@ -35,14 +35,14 @@ TB_PRODUCT = {
     'pl': 'https://touringbee.com/pl/product/buda-castle-tour-pl/',
     'ru': 'https://touringbee.com/ru/product/progulka-po-budaiskoi-kreposti/',
 }
-TIQ_CHURCH = 'https://www.tiqets.com/{l}/matthias-church-tickets-l123104/?partner=touringbee_limited-180893&amp;tq_campaign=budacastleguide'
+TIQ_CHURCH = 'https://www.tiqets.com/{l}/budapest-c68199/budapest-card-p974576/?partner=touringbee_limited-180893&amp;tq_campaign=budacastleguide'
 GYG_CAVES = 'https://www.getyourguide.com/buda-castle-caves-l158583/?partner_id=0M4BUCG&amp;utm_medium=travel_agent'
 BKG_HOTELS = 'https://www.booking.com/searchresults.html?ss=Castle+District%2C+Budapest&amp;dest_id=1244&amp;dest_type=district&amp;aid=1437498&amp;label=budacastleguide'
 
 # ---------------------------------------------------------------- UI strings
 T = {
  'en': dict(brand_a='Buda Castle', brand_b='Guide', guides='Guides', all_guides='All guides',
-   buy='Buy the audio guide — €9.99', buy_short='Buy €9.99', trips_btn='Matthias Church tickets', trips_url=TIQ_CHURCH.format(l='en'),
+   buy='Buy the audio guide — €9.99', buy_short='Buy €9.99', trips_btn='Budapest Card', trips_url=TIQ_CHURCH.format(l='en'),
    listen='Listen to a preview', home='Home', byline='By Eugene, TouringBee · Updated December 2026',
    toc='On this page', faq='FAQ', sticky_title='Buda Castle audio guide', sticky_sub='· 25 stops · offline · 7 languages',
    card_h='Walking Buda Castle on your own?',
@@ -67,18 +67,18 @@ T = {
    in_h='What Is This Tour?', in_p='A self-guided audio tour you play on your phone as you walk. An offline GPS map shows where you are, and you start each story yourself when you reach the spot — so you keep your eyes on the castle, not on a screen. Buy once, use offline, keep it for a year.',
    d_h="Stories You'll Hear on the Walk", d_p='A few of the places and stories on the route. Tap a card to read more about the place; the full route unfolds in the audio guide as you walk.',
    d=[('vienna-gate-720.webp','The Vienna Gate','Where the walk begins — and why a Hungarian saying compares a loud mouth to this gate.'),
-      ('zsolnay-roof-800.webp','Matthias Church and the raven','Why a raven holding a ring sits on a church spire and on a king\'s coat of arms.'),
-      ('bastion-arch-800.webp','Fisherman\'s Bastion','A lookout built for a thousand-year anniversary, and the fishermen it is named after.'),
+      ('zsolnay-roof-800.webp','Matthias Church and the raven','Why a raven holding a ring appears on the church and on a king\'s coat of arms.'),
+      ('bastion-arch-800.webp','Fisherman\'s Bastion','A turn-of-the-century lookout on the old walls — and where its name may come from.'),
       ('hadik-720.webp','The hussar and his horse','The general who took Berlin for a day — and why students rub his horse before exams.'),
       ('turul-800.webp','The Turul','The mythical bird of the Hungarian founding legend, wings spread over the palace gate.'),
       ('funicular-bridge-720.webp','The Chain Bridge view','Where the walk ends: the funicular, the bridge and a legend about stone lions.')],
    how_h='How the Audio Tour Works', how=[('Buy the guide','One payment, instant access. No subscription.'),('Download the app','Get the TouringBee app on iOS or Android and download the tour on Wi-Fi.'),('Start at the Vienna Gate','Open the guide at the north end of the hill, follow the offline map and start each story yourself.'),('Pause & resume','Go at your own pace, stop for Matthias Church or a coffee, and pick up where you left off.')],
    how_btn='Get the Audio Guide',
    pa_h='Book Tickets & Extras', pa_p='Want to go inside, or add something the audio walk doesn\'t cover? These are the partners we use.',
-   pa=[('Tiqets','Matthias Church tickets','Entry to the painted interior of the coronation church · mobile ticket',TIQ_CHURCH.format(l='en'),'matthias-church-roof-800.webp','Book on Tiqets →'),
+   pa=[('Tiqets','Budapest Card','Unlimited public transport, the National Gallery and 30+ museums and sights · 24 to 120 hours',TIQ_CHURCH.format(l='en'),'matthias-church-roof-800.webp','Book on Tiqets →'),
        ('GetYourGuide','Caves under Castle Hill','Guided tours of the cave system beneath the district — a different side of the hill',GYG_CAVES,'hospital-rock-720.webp','See cave tours →'),
        ('Booking.com','Hotels in the Castle District','Wake up on the hill, or stay in Víziváros just below it',BKG_HOTELS,'northern-streets-800.webp','See hotels →')],
-   mt_h='More Audio Tours Nearby', mt=[('Budapest','The Pest side: the Parliament, the Basilica and the great boulevards, at your own pace.','https://touringbee.com/product/budapest-city-tour/','parliament-view-800.webp'),('Vienna','The Habsburg capital upriver, from the Hofburg to St Stephen\'s Cathedral.','https://touringbee.com/product/vienna-sightseeing-tour/','palace-sunset-800.webp'),('Prague Castle','Another castle on a hill above a river: the palace, the cathedral and Golden Lane.','https://touringbee.com/product/prague-castle-audio-guide/','church-storm-800.webp')],
+   mt_h='More Audio Tours Nearby', mt=[('Budapest','The Pest side: the Parliament, the Basilica and the great boulevards, at your own pace.','https://touringbee.com/product/budapest-city-tour/','parliament-view-800.webp'),('Vienna','The Habsburg capital upriver, from the Hofburg to St Stephen\'s Cathedral.','https://touringbee.com/product/vienna-sightseeing-tour/','vienna-tb-800.webp'),('Prague Castle','Another castle on a hill above a river: the palace, the cathedral and Golden Lane.','https://touringbee.com/product/prague-castle-audio-guide/','prague-tb-800.webp')],
    mt_btn='{n} audio guide — €9.99', mt_p='Travelling on through Central Europe? The same self-guided format: GPS, offline map, stories at each stop.', mt_meta='Self-guided audio walk · GPS · offline',
    au_h='About the Author', au_p=['This guide is written by <strong>Eugene</strong>, founder of TouringBee and of the travel-content network paris10.travel. He worked as a tour guide before building TouringBee\'s self-guided audio tours, including the Buda Castle walk.','Every price, opening hour and timetable on this site is checked against the official websites of the church, the museums and the city transport company, with the season it was verified for. The aim is to leave you more confident and better prepared — and, if you want the full story on the spot, to walk it with you through the app.'],
    fi_h='Walk Buda Castle With Every Story in Your Ears', fi_p='Give Castle Hill a few unhurried hours, start at the quiet north end, and finish above the Danube with the stories of kings, hussars and rebuilders in your ears.', fi_btn='Get the Audio Tour — €9.99',
@@ -130,7 +130,7 @@ ALT = {
         'trinity_t': 'The baroque Holy Trinity Column in front of Matthias Church',
         'hadik_t': 'The equestrian statue of the hussar general András Hadik',
         'rock_t': 'The entrance to the Hospital in the Rock museum',
-        'sandor_t': 'Sándor Palace, the office of the President of Hungary, with guards at the gate',
+        'sandor_t': 'Sándor Palace, the office of the President of Hungary',
         'fount_t': 'The Matthias Fountain in a courtyard of the Royal Palace',
         'funi_t': 'The funicular track and the Chain Bridge seen from the top of Castle Hill'},
 }

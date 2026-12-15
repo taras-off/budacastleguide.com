@@ -28,12 +28,14 @@ This page sorts it out: what is free, what costs money, how much, when it is ope
 | Royal Palace courtyards and terraces | — | Yes | Including the Danube terrace |
 | Fisherman's Bastion lower terraces | — | Yes, 24/7 | Most of the bastion |
 | Fisherman's Bastion upper turrets | 1,700 Ft | Free before 9:00 and in the evening | Card only |
-| Matthias Church | 3,400 Ft | Under 6 | Valid any day in the calendar year |
+| Matthias Church | 3,400 Ft | Under 6 | One entry, any day of the calendar year |
 | Matthias Church tower | 4,000 Ft | Under 6 | Timed slot, 197 steps |
 | Funicular (Budavári Sikló) | 4,500 Ft one way · 5,500 Ft return | — | Not covered by transport passes |
-| Hungarian National Gallery | See mng.hu | — | Closed Mondays |
+| Mary Magdalene Tower | 1,700 Ft | — | Paid lookout; closed 24–31 Dec |
+| Hungarian National Gallery | 5,800 Ft (permanent collection) | — | Closed Mondays (open Mon 28 Dec 2026) |
 | Budapest History Museum (Castle Museum) | See btm.hu | — | Free with Budapest Card |
-| Hospital in the Rock | See sziklakorhaz.eu | — | Guided tour only |
+| St Stephen's Hall (Royal Palace) | See szentistvanterem.hu | — | Timed tickets; entrance via the Castle Museum |
+| Hospital in the Rock | See sziklakorhaz.eu | — | Guided tour only; no children under 6 |
 
 ---
 
@@ -78,7 +80,7 @@ Students, children aged 6–14 and EU seniors pay half; children under 6 go free
 
 ### 4. The funicular
 
-The Budavári Sikló has run between Clark Ádám tér, at the Buda end of the Chain Bridge, and the Royal Palace since 1870. It runs daily 08:00–22:00, with ticket sales until 21:50, and stops on some Mondays for maintenance.
+The Budavári Sikló has run between Clark Ádám tér, at the Buda end of the Chain Bridge, and the Royal Palace; it first opened in 1870 and was rebuilt in 1986. It runs daily 08:00–22:00, with ticket sales until 21:50, and stops on some Mondays for maintenance; see the holiday closures below.
 
 | Ticket | Adult | Child 3–14 |
 |---|---|---|
@@ -109,7 +111,7 @@ A Second World War hospital and Cold War nuclear bunker built into the caves und
 | Have 2–3 hours and see the hill once | Matthias Church | Upper turrets (go early or late instead) |
 | Love views | Matthias Church tower | Funicular up (take the bus) |
 | Love art | National Gallery | — |
-| Travel with children | Hospital in the Rock or a cave tour | Tower (197 steps) |
+| Travel with children | A cave tour (the Hospital in the Rock admits no under-6s) | Tower (197 steps) |
 | Are on a tight budget | Nothing: the walk and the views are free | — |
 
 Our view: the inside of Matthias Church is the one ticket nearly everyone is glad they bought. The upper bastion turrets give a slightly better angle on the same view you get for free from the lower terraces, so there is little reason to pay when you can go up for free at 8:30 or after sunset.
@@ -118,13 +120,13 @@ Our view: the inside of Matthias Church is the one ticket nearly everyone is gla
 
 ## How to buy: online or on the spot
 
-**Matthias Church and tower:** on the church's own website, [matyas-templom.hu](https://matyas-templom.hu/en/buy-tickets/), or at the ticket office opposite the church. Buying the church ticket online makes sense because it is valid all year: you can walk in at whatever moment the queue is shortest. Tower slots are limited, so book them a day or two ahead in high season.
+**Matthias Church and tower:** on the church's own website, [matyas-templom.hu](https://matyas-templom.hu/en/buy-tickets/), or at the ticket office opposite the church. Buying the church ticket online makes sense because it is valid for one entry on any day of the calendar year: you can walk in at whatever moment the queue is shortest. Tower slots are limited, so book them a day or two ahead in high season.
 
-**Fisherman's Bastion:** at the kiosk, by card. There is nothing to book.
+**Fisherman's Bastion and Mary Magdalene Tower:** at the box office by card, or full-price tickets online at [ticket.budavar.hu](https://ticket.budavar.hu/). Reduced tickets are sold on site only.
 
 **Funicular:** at the lower or upper station; fares and maintenance days are on the [BKV funicular page](https://bkv.hu/en/content/buda_castle_funicular).
 
-**Museums and the Hospital in the Rock:** on their official websites — the [Hungarian National Gallery](https://mng.hu/en/), the [Budapest History Museum](https://btm.hu/en/information-for-your-visit/) and the [Hospital in the Rock](https://sziklakorhaz.eu/en/information) — or at the door.
+**Museums and the Hospital in the Rock:** on their official websites — the [Hungarian National Gallery](https://en.mng.hu/plan-your-visit/), the [Budapest History Museum](https://btm.jegy.hu/program/varmuzeum-99-btm-156554/1089202?lang=en) and the [Hospital in the Rock](https://sziklakorhaz.eu/en/information) — or at the door.
 
 Resellers also sell Matthias Church entry, usually bundled with a guided walk. That is a different product — a guided tour that includes the church — and it costs more than the ticket alone.
 
@@ -147,10 +149,13 @@ So the card pays off if you are in Budapest for three days, use public transport
 | Matthias Church | Published day by day; 9:00–17:00, last entry 16:45 when we checked | During services and official visits |
 | Hungarian National Gallery | Tue–Sun 10:00–18:00, last entry 17:00 | Monday |
 | Budapest History Museum (Castle Museum) | 10:00–18:00 (official visitor page) | Check holidays |
-| Hospital in the Rock | Daily 10:00–19:00, last tour 18:00 | — |
+| Mary Magdalene Tower | 9:00–19:00; 9:00–21:00 Jun–Sep | 24–31 Dec |
+| Hospital in the Rock | Daily 10:00–19:00, last tour 18:00 | 24, 25, 31 Dec, 1 Jan, 1 Nov |
 | Funicular | Daily 08:00–22:00 | Some Mondays (maintenance) |
 
 Matthias Church is an active church, and liturgical events and state visits take priority over sightseeing. Check the day's hours on its homepage before you plan around it.
+
+**Christmas and New Year 2026–27.** The funicular is closed on 24 and 28 December, opens only at 15:00 on 1 January and is closed from 4 to 22 January 2027 — take bus 16 or 16A instead. The National Gallery is closed on 24–25 December but open on Monday 28 December, until 16:00 on 31 December and from 12:00 on 1 January. The Castle Museum is closed on 24–26 December. The Hospital in the Rock is closed on 24, 25 and 31 December and on 1 January. Mary Magdalene Tower is closed on 24–31 December, while the bastion's upper turrets are free on those days.
 
 ---
 
@@ -177,7 +182,7 @@ A lot. The free part of Buda Castle is most of Buda Castle:
 - The whole Castle District, its streets and squares, day and night.
 - Fisherman's Bastion's arcades and lower terraces, and the upper turrets outside paid hours.
 - The Royal Palace courtyards, the Matthias Fountain and the Danube terrace.
-- The changing of the guard outside Sándor Palace, on the hour during the day.
+- The view over the Chain Bridge from the terrace by Sándor Palace and the funicular.
 - The outside of Matthias Church, the Holy Trinity Column and the Mary Magdalene Tower.
 
 That is also the ground our audio guide covers: the stories of what you see outside, for the parts that have no ticket and no sign.
@@ -186,7 +191,7 @@ That is also the ground our audio guide covers: the stories of what you see outs
 
 ## Practical tips
 
-- Buy the Matthias Church ticket online and use it whenever the queue is short — it is valid all year.
+- Buy the Matthias Church ticket online and use it whenever the queue is short — it is valid for one entry on any day of the calendar year.
 - Visit the bastion turrets before 9:00 or after the paid window: same view, no ticket.
 - Take a card: the bastion kiosk is card only.
 - Keep the funicular for the way down, when the queue at the top is usually shorter.

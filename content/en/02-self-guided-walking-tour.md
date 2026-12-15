@@ -44,7 +44,7 @@ The two hours are the length of the audio, not the time the visit takes. With wa
 
 **The crowds are concentrated in one place.** Tour groups gather in the square between Matthias Church and Fisherman's Bastion. A route that starts at the Vienna Gate lets you see the quiet north first and reach the busy middle when you have already got your bearings.
 
-**You choose the pace.** Want twenty minutes in Matthias Church, or a cake at a two-hundred-year-old café halfway along? Pause the guide and pick it up again. Nobody is waiting for you.
+**You choose the pace.** Want twenty minutes in Matthias Church, or a coffee break halfway along? Pause the guide and pick it up again. Nobody is waiting for you.
 
 **It costs less than a group tour.** One payment of €9.99 covers the whole route, and the tour stays on your phone for a year.
 
@@ -56,9 +56,9 @@ The walk runs the full length of Castle Hill, north to south. We won't give away
 
 **1. The quiet north.** You enter through the Vienna Gate, where a Saturday market once stood, and walk past the National Archives and the old residential streets. This is where you learn to spot the medieval traces in rebuilt houses, and where the story of how Buda began is told.
 
-**2. The coronation church and the bastion.** The route reaches Matthias Church and the Holy Trinity Column, then Fisherman's Bastion and the equestrian statue of Saint Stephen. Here the guide covers the kings, the raven on the spire, and how a 19th-century anniversary produced the most photographed lookout in Budapest.
+**2. The coronation church and the bastion.** The route reaches Matthias Church and the Holy Trinity Column, then Fisherman's Bastion and the equestrian statue of Saint Stephen. Here the guide covers the kings, the raven with the ring, and how a 19th-century anniversary produced the most photographed lookout in Budapest.
 
-**3. Through the middle of the hill.** Back into the streets: a famous composer's plaque, a tower without its church, two statues of hussars with very different reputations, the entrance to the hospital built inside the rock, a café that has served cakes for two centuries, and the caves where, so the legend says, a notorious prince was held prisoner.
+**3. Through the middle of the hill.** Back into the streets: a famous composer's plaque, a tower without its church, two statues of hussars with very different reputations, the entrance to the hospital built inside the rock, a pastry shop that served cakes for almost two centuries, and the caves where, so the legend says, a notorious prince was held prisoner.
 
 **4. The Royal Palace.** The route crosses to the palace, with its fountain, courtyards and statues, and the bronze bird that Hungarians treat as a national symbol.
 
@@ -72,8 +72,8 @@ You can start the walk anywhere and in any order, but north to south works best:
 
 A few of the threads that run through the tour, without the punchlines:
 
-- Why a raven holding a ring appears on a church spire and on a king's coat of arms.
-- What links the King of Hungary to the real Count Dracula.
+- Why a raven holding a ring appears on a church and on a king's coat of arms.
+- What links the King of Hungary to Vlad the Impaler, the prince behind the Dracula legend.
 - How a Hungarian pianist made audiences across Europe lose their heads in the 1840s.
 - How the hussar's jacket went from Hungarian national costume to the fashion of every army in Europe.
 - Which world-famous escape artist was born in Budapest and kept it quiet.

@@ -38,7 +38,7 @@ This page compares the three options honestly, including when we would recommend
 
 **Good for:** a short visit focused on the views, travellers who already know Hungarian history, return visits.
 
-The views are the easiest part of the castle to enjoy without help, and they are free: the bastion terraces, the palace's Danube terrace and the walls by the Vienna Gate. What you lose is everything that isn't labelled. Signs on the hill are few and brief, and the most interesting things — why a raven sits on a church spire, which stones survived the war, what is under your feet — have no sign at all.
+The views are the easiest part of the castle to enjoy without help, and they are free: the bastion terraces, the palace's Danube terrace and the walls by the Vienna Gate. What you lose is everything that isn't labelled. Signs on the hill are few and brief, and the most interesting things — why a raven sits on a church, which stones survived the war, what is under your feet — have no sign at all.
 
 ---
 

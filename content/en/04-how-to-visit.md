@@ -57,11 +57,11 @@ Done in reverse, you walk the length of the hill and then have to come all the w
 | 11:00 | Coffee break in the middle of the hill | Before the lunch rush |
 | 11:45 | The middle streets, Hadik statue, Mary Magdalene Tower | Calmer side of the hill |
 | 12:30 | Royal Palace courtyards, Matthias Fountain, Danube terrace | Big open spaces, free |
-| 13:15 | Sándor Palace and the funicular down | Guard change on the hour |
+| 13:15 | Sándor Palace and the funicular down | Funicular closed 24 & 28 Dec and 4–22 Jan: take bus 16 |
 
-For an afternoon visit, shift everything by about six hours: start around 15:00, see Matthias Church before its last entry (16:45 when we checked), and be on the bastion or the palace terrace for sunset.
+An afternoon visit depends on the season. From May to August you can start around 15:00–16:00, see Matthias Church before its last entry (16:45 when we checked) and still be on the terraces for sunset. In winter the sun sets before 16:00, so start no later than 13:00: church first, then the bastion, and the lit-up palace terrace after dark.
 
-If you are using our audio guide, the stops follow this same order; just pause it whenever you go inside.
+Our audio guide starts and ends in the same places but takes its own order in between; pause it whenever you go inside.
 
 ---
 
@@ -120,7 +120,7 @@ If you want the same self-guided format on the Pest side, TouringBee also has a 
 
 ## Visiting with children
 
-Children usually like the castle more than adults expect: the bastion's turrets look like a fairy-tale fortress, the guard change at Sándor Palace has drums and rifles, and the caves and the Hospital in the Rock feel like an adventure. Keep in mind:
+Children usually like the castle more than adults expect: the bastion's turrets look like a fairy-tale fortress, and the caves feel like an adventure. Keep in mind:
 
 - Cobbles and steps make pushchairs hard work; a carrier is easier.
 - The church tower has 197 steps and no lift.
@@ -138,7 +138,7 @@ The top of the hill is fairly flat once you are up, but the surfaces are cobbled
 ## Practical tips
 
 - Wear flat, closed shoes: the cobbles are polished and slippery when wet.
-- Carry a scarf for the church dress code (knees and shoulders covered).
+- Dress for the church: shoulders covered, trousers or skirt to the knee.
 - Take a card for the bastion kiosk.
 - Download your audio guide or maps on Wi-Fi beforehand.
 - Check whether you are visiting on a Monday: the National Gallery is closed and the funicular may stop for maintenance.
@@ -170,7 +170,7 @@ Neither: start at the Vienna Gate. You see the quiet part first and finish next 
 Yes. The district is open around the clock and the bastion terraces are free and lit. The church and museums close in the late afternoon.
 
 **Is Buda Castle suitable for children?**
-Yes. The bastion turrets, the guard change and the caves are popular with children. Bring a carrier rather than a pushchair.
+Yes. The bastion turrets and the caves are popular with children. The Hospital in the Rock admits no children under 6 and does not recommend it under 12. Cobbles and steps make a carrier easier than a pushchair.
 
 **Do I need to book anything in advance?**
 Not for the district. A Matthias Church tower slot and a Hospital in the Rock tour are worth booking in high season; the church ticket itself is valid any day of the year.
@@ -189,7 +189,7 @@ Not for the district. A Matthias Church tower slot and a Hospital in the Rock to
 
 ## Walk it with the stories
 
-Our audio guide follows this plan from the Vienna Gate to the Chain Bridge: 25 stops, about two hours of audio, offline map, seven languages.
+Our audio guide runs from the Vienna Gate to the Chain Bridge view, in its own order: 25 stops, about two hours of audio, offline map, seven languages.
 
 [Get the Buda Castle audio guide — €9.99](#audio)
 

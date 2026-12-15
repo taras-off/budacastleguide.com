@@ -43,7 +43,7 @@ All these buses accept normal BKK tickets and passes. Diversions happen during e
 
 ## By funicular: the scenic way
 
-The **Budavári Sikló** has run between **Clark Ádám tér**, at the Buda end of the Chain Bridge, and **Szent György tér** by the Royal Palace since 1870. It runs daily 08:00–22:00, with ticket sales until 21:50, and stops on some Mondays for maintenance.
+The **Budavári Sikló** has run between **Clark Ádám tér**, at the Buda end of the Chain Bridge, and **Szent György tér** by the Royal Palace. It first opened in 1870 and was rebuilt in 1986 after wartime destruction. It runs daily 08:00–22:00, with ticket sales until 21:50, and stops on some Mondays for maintenance. Over the 2026–27 holidays it is closed on 24 and 28 December, opens at 15:00 on 1 January and is closed from 4 to 22 January 2027 — on those days take bus 16 or 16A up.
 
 | Ticket | Adult | Child 3–14 |
 |---|---|---|

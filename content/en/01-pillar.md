@@ -39,7 +39,7 @@ The simplest way to do that is to walk it with the stories in your ears. Our [Bu
 
 ## Why Buda Castle is worth the climb
 
-From the Pest embankment the hill looks like one long palace with a green dome. Up close it is a small town: a grid of narrow streets with pastel houses, two churches, a string of squares and a row of terraces facing the river. People have lived on this ridge since King Béla IV fortified it after the Mongol invasion of 1241–42, and for most of the Middle Ages this was the royal seat of Hungary.
+From the Pest embankment the hill looks like one long palace with a green dome. Up close it is a small town: a grid of narrow streets with pastel houses, two churches, a string of squares and a row of terraces facing the river. People have lived on this ridge since King Béla IV fortified it after the Mongol invasion of 1241–42, and in the late Middle Ages Buda became the permanent royal seat of Hungary.
 
 The hill has been rebuilt more than once. The Ottomans held Buda for almost a century and a half, until the siege of 1686. The Habsburgs raised a baroque palace in the 18th century and enlarged it around 1900. The Second World War left most of the district in ruins in 1945. What you walk through today is largely a careful reconstruction, with fragments of the older town left visible in walls and doorways — which is half the fun once you know where to look.
 
@@ -62,15 +62,15 @@ Here are the places most visitors come for, from north to south — the order in
 | Sight | What it is | Ticket |
 |---|---|---|
 | **Vienna Gate** | Northern entrance to the walled district | Free |
-| **Mary Magdalene Tower** | Tower of a church destroyed in 1944–45 | Paid lookout |
+| **Mary Magdalene Tower** | Tower of a church wrecked in 1944–45 and pulled down after the war | Paid lookout |
 | **Matthias Church** | Coronation church with a painted interior | 3,400 Ft |
 | **Fisherman's Bastion** | Lookout terraces and seven turrets | Lower free; upper 1,700 Ft by day |
 | **Holy Trinity Column** | Baroque plague column in the main square | Free |
 | **Hospital in the Rock** | Wartime hospital and Cold War bunker inside the hill | Guided tour only |
-| **Sándor Palace** | Office of the President, with a guard change | Free to watch |
+| **Sándor Palace** | Office of the President | Free to see from outside |
 | **Royal Palace** | National Gallery and Budapest History Museum | Separate tickets |
 | **Matthias Fountain** | Bronze hunting scene in the palace courtyard | Free |
-| **Funicular** | 1870 cable car down to the Chain Bridge | 4,500 Ft one way |
+| **Funicular** | Opened 1870, rebuilt 1986; down to the Chain Bridge | 4,500 Ft one way |
 
 Every one of these can be seen from the outside without a ticket. If you only pay for one thing, our recommendation is the inside of Matthias Church: nothing else on the hill looks like it.
 
@@ -84,8 +84,9 @@ You don't need a ticket to enter Buda Castle. The district has no gate and no fe
 |---|---|---|
 | Matthias Church | 3,400 Ft | matyas-templom.hu or on site |
 | Matthias Church tower | 4,000 Ft (timed slot) | matyas-templom.hu |
-| Fisherman's Bastion upper turrets | 1,700 Ft, card only | Kiosk on the bastion |
+| Fisherman's Bastion upper turrets | 1,700 Ft, card only | Box office on the bastion or ticket.budavar.hu |
 | Funicular | 4,500 Ft one way · 5,500 Ft return | Lower or upper station |
+| Mary Magdalene Tower | 1,700 Ft | Box office or ticket.budavar.hu |
 | National Gallery, History Museum, Hospital in the Rock | See each museum's site | Online or at the door |
 
 Two details save money. The church ticket can be used on any day of the calendar year, not only on the date you pick, so you can buy it before the trip and go in whenever the queue is short. And the upper bastion turrets are free before 9:00 and after 19:00 (21:00 in summer), which is also when the light is best.
@@ -121,7 +122,7 @@ Mondays need a check: the National Gallery is closed, and the funicular stops on
 ## Before you go
 
 - **Shoes.** Most streets are cobbled and the paths up the hill are steep. Flat, closed shoes are worth it.
-- **Dress code.** Matthias Church asks for knees and shoulders covered; a scarf in the bag solves it.
+- **Dress code.** Matthias Church asks for shoulders covered and trousers, skirts or shorts that reach the knee. A scarf fixes the shoulders, not the knees.
 - **Card or cash.** The bastion kiosk takes cards only; small cafés sometimes prefer forints in cash.
 - **Water.** There is not much shade on the terraces in summer.
 - **Headphones.** If you use an audio guide, one earbud lets you hear the street and the story at the same time.
@@ -130,7 +131,7 @@ Mondays need a check: the National Gallery is closed, and the funicular stops on
 
 ## Seeing it on your own vs with a guide
 
-There are three ways to do Buda Castle: alone with a map, with a live guide, or with a self-guided audio tour. Walking alone is free and fine for the views, but most of what makes the hill interesting is invisible: why a raven with a ring appears on the church spire, why students rub a bronze horse before exams, what lies in the caves under your feet.
+There are three ways to do Buda Castle: alone with a map, with a live guide, or with a self-guided audio tour. Walking alone is free and fine for the views, but most of what makes the hill interesting is invisible: why a raven with a ring appears on Matthias Church, why students rub a bronze horse before exams, what lies in the caves under your feet.
 
 A live guided walk tells those stories and suits people who like a group and a fixed start time. A self-guided audio walk tells you the stories at each stop while you choose the pace, the order and the breaks, and it costs less than a group tour. Our honest comparison, with when each one makes sense, is on the page [guided vs self-guided tour of Buda Castle](/buda-castle-guided-vs-self-guided-tour/).
 
@@ -172,7 +173,7 @@ Sleeping on Castle Hill means quiet evenings and empty streets in the morning, a
 - **Thinking the castle is one building you need a ticket for.** The district is free; you buy tickets only for the church, the tower, the turrets and the museums.
 - **Seeing only the bastion and the church.** The palace terrace, the northern streets and the Vienna Gate are a few minutes away and much calmer.
 - **Paying for the upper bastion at sunset in summer.** It is free after 21:00 in summer and after 19:00 the rest of the year.
-- **Arriving at Matthias Church in shorts, or without checking the day's hours.** The dress code is enforced, and services or official visits can change the visiting hours.
+- **Arriving at Matthias Church in shorts above the knee, or without checking the day's hours.** The dress code is enforced, and services or official visits can change the visiting hours.
 - **Taking the funicular up at midday.** The queue at Clark Ádám tér can be long; bus 16 is quicker and covered by a normal ticket.
 
 ---

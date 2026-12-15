@@ -10,7 +10,7 @@ verified: "Hours checked December 2026"
 
 # Best Time to Visit Buda Castle: Season, Day and Hour
 
-**Quick answer:** Come early in the morning or late in the afternoon, on a weekday, in spring or autumn. Fisherman's Bastion faces east over the Danube, so sunrise is the time for light and empty terraces, and its upper turrets are free before 9:00 and after 19:00 (21:00 in summer). Avoid the square by Matthias Church between about 10:00 and 16:00, and check Mondays, when the National Gallery is closed. If you walk it with our [self-guided audio tour](#audio), you choose the hour yourself — no fixed departures.
+**Quick answer:** Come early in the morning or late in the afternoon, on a weekday, in spring or autumn. Fisherman's Bastion faces east over the Danube, so early morning is the time for soft light over Pest and empty terraces, and its upper turrets are free before 9:00 and after 19:00 (21:00 in summer). Avoid the square by Matthias Church between about 10:00 and 16:00, and check Mondays, when the National Gallery is closed. If you walk it with our [self-guided audio tour](#audio), you choose the hour yourself — no fixed departures.
 
 Buda Castle never closes, which makes timing your best tool. The district is the same at 7:00 and at 14:00; the experience is not.
 
@@ -64,7 +64,7 @@ A note on national holidays: on **15 March, 20 August and 23 October** the basti
 
 ## Sunrise and sunset
 
-Fisherman's Bastion looks east, across the river to Pest. That makes it a **sunrise** spot: the light comes from behind the Parliament, the terraces are quiet, and you can go up to the turrets for free.
+Fisherman's Bastion looks east, across the river to Pest. That makes it a **sunrise** spot: the light comes up over Pest (behind the Parliament in summer, further south in winter), the terraces are quiet, and you can go up to the turrets for free.
 
 At **sunset** the sun sets behind you, over the Buda hills, and lights up the Pest side and the Parliament facade in warm colours. It is beautiful, but it is also the most popular moment of the day on the bastion. For the sun itself going down, walk to the western ramparts: the Tóth Árpád sétány promenade runs along the west side of the hill, faces the Buda hills and is much calmer.
 
@@ -73,6 +73,9 @@ At **sunset** the sun sets behind you, over the Buda hills, and lights up the Pe
 ## Christmas and New Year
 
 From **24 to 31 December** the bastion's upper turrets are free all day. Matthias Church holds Christmas services, so visiting hours change; check the church's homepage for each day.
+
+**Christmas and New Year 2026–27.** The funicular is closed on 24 and 28 December, opens only at 15:00 on 1 January and is closed from 4 to 22 January 2027 — take bus 16 or 16A instead. The National Gallery is closed on 24–25 December but open on Monday 28 December, until 16:00 on 31 December and from 12:00 on 1 January. The Castle Museum is closed on 24–26 December. The Hospital in the Rock is closed on 24, 25 and 31 December and on 1 January. Mary Magdalene Tower is closed on 24–31 December, while the bastion's upper turrets are free on those days.
+
 
 ---
 
@@ -89,7 +92,7 @@ From **24 to 31 December** the bastion's upper turrets are free all day. Matthia
 
 | Time | Plan |
 |---|---|
-| 7:30 | Bus to the castle; bastion turrets for sunrise, free |
+| 7:30 | Bus to the castle; bastion turrets in the early light, free |
 | 9:00 | Matthias Church inside |
 | 10:00 | Northern streets and the Vienna Gate, while groups fill the bastion |
 | 11:30 | Coffee and cake |
@@ -152,7 +155,7 @@ Fisherman's Bastion for the classic view of the Parliament in evening light; the
 
 ## Pick your hour
 
-The audio walk starts whenever you do: at sunrise on an empty bastion or in the evening light. 25 stops, about two hours of stories, offline.
+The audio walk starts whenever you do: at the Vienna Gate in the early morning or in the evening light. 25 stops, about two hours of stories, offline.
 
 [Get the Buda Castle audio guide — €9.99](#audio)
 

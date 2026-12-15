@@ -10,7 +10,7 @@ verified: "Checked December 2026"
 
 # What to See in Buda Castle: 12 Highlights From North to South
 
-**Quick answer:** The highlights of Buda Castle are Matthias Church, Fisherman's Bastion, the Royal Palace with its courtyards and Danube terrace, the Vienna Gate and the old streets around it, the Mary Magdalene Tower, the statue of Saint Stephen, the Hadik statue, Sándor Palace with its guard, the Turul bird and the funicular. All of them can be seen from outside for free. They are listed here in the order you meet them walking from north to south — the same order as our [self-guided audio walk](#audio), which has the stories for 25 stops.
+**Quick answer:** The highlights of Buda Castle are Matthias Church, Fisherman's Bastion, the Royal Palace with its courtyards and Danube terrace, the Vienna Gate and the old streets around it, the Mary Magdalene Tower, the statue of Saint Stephen, the Hadik statue, Sándor Palace, the Turul bird and the funicular. All of them can be seen from outside for free. They are listed here in the order you meet them walking from north to south. Our [self-guided audio walk](#audio) covers the same ground in its own order and tells the stories at 25 stops.
 
 Castle Hill is compact but dense. In three hours you pass medieval doorways, a coronation church, a lookout built for a millennium celebration, a palace rebuilt twice and statues with stories that range from heroic to frankly silly. The trick is knowing what you are looking at.
 
@@ -31,7 +31,7 @@ Here are twelve places worth stopping at, with what to look for at each and whet
 | 7 | Saint Stephen statue | Centre | Yes | — |
 | 8 | Hadik statue | Centre-south | Yes | — |
 | 9 | Under the hill: caves and the Hospital in the Rock | Centre | Entrances | Guided tours |
-| 10 | Sándor Palace and the guard | South | Yes | Rare open days |
+| 10 | Sándor Palace | South | Yes | Rare open days |
 | 11 | Royal Palace, Matthias Fountain, Turul | South | Courtyards | Museums |
 | 12 | Funicular and the Chain Bridge view | South | View free | 4,500 Ft one way |
 
@@ -55,7 +55,7 @@ Táncsics Mihály utca, Fortuna utca and Úri utca run the length of the norther
 
 ## 3. The Mary Magdalene Tower
 
-A lone Gothic tower on Kapisztrán tér. The church it belonged to was destroyed in the siege of 1944–45; only the tower and one rebuilt window remain, with the outline of the nave marked on the ground. The tower is now a paid lookout.
+A lone Gothic tower on Kapisztrán tér. The church it belonged to was badly damaged in the siege of 1944–45 and pulled down after the war; only the tower and one rebuilt window remain, with the outline of the nave marked on the ground. The tower is now a paid lookout.
 
 **Look for:** the reconstructed window standing on its own, and the footprint of the church beside the tower.
 
@@ -65,7 +65,7 @@ A lone Gothic tower on Kapisztrán tér. The church it belonged to was destroyed
 
 The Church of Our Lady of Buda, where Franz Joseph was crowned King of Hungary in 1867. Its present look comes from Frigyes Schulek's restoration in the late 19th century: a lace-like spire and a roof of coloured Zsolnay tiles outside, and inside, walls painted from floor to vault in patterns and figures. If you pay for one interior on the hill, make it this one.
 
-**Look for:** a raven holding a ring near the top of the spire — the emblem of King Matthias, after whom the church is popularly named.
+**Look for:** a raven holding a ring on the small stair turret by the Bride's Gate on the south side — the emblem of King Matthias, after whom the church is popularly named.
 
 *Ticket: 3,400 Ft. Tower: 4,000 Ft, 197 steps. Knees and shoulders covered.*
 
@@ -81,7 +81,7 @@ The baroque column in front of the church was raised in the early 18th century i
 
 ## 6. Fisherman's Bastion
 
-The white terraces and seven towers you have seen on every Budapest postcard. Designed by Schulek and built between 1895 and 1902, the bastion was never meant for defence: it was built as a lookout and a setting for the church, timed with the celebrations of a thousand years of Hungary. The seven towers are usually said to stand for the seven Magyar tribes.
+The white terraces and seven towers you have seen on every Budapest postcard. Frigyes Schulek designed it, and it went up around 1895–1902 on the line of the old medieval walls. The new structure was never meant for defence: it is a lookout and a setting for the church, planned in the years of Hungary's thousand-year celebrations. The name probably comes from the fishermen's quarter below the wall; the story of a fishermen's guild defending it is a legend. The seven towers are usually said to stand for the seven Magyar tribes.
 
 **Look for:** the Parliament directly across the river, framed by the arches.
 
@@ -113,17 +113,17 @@ The ridge is honeycombed with natural caves and cellars, several kilometres in t
 
 ---
 
-## 10. Sándor Palace and the changing of the guard
+## 10. Sándor Palace
 
-A neoclassical palace from the early 19th century, now the office of the President of Hungary. It was destroyed in 1945 and rebuilt in the early 2000s. In front of it, the guard changes on the hour during the day — a short, precise ceremony that draws a small crowd.
+A neoclassical palace from the early 19th century, now the office of the President of Hungary. It was badly damaged in 1945, kept as a shell with a roof over the walls, and restored in 2002. A changing-of-the-guard ceremony used to take place here on the hour, but it was suspended in August 2026 and we found no current schedule.
 
-**Look for:** the guards' uniforms and the drill at the top of the hour.
+**Look for:** the view straight down to the Chain Bridge from the terrace next door.
 
 ---
 
 ## 11. The Royal Palace, the Matthias Fountain and the Turul
 
-The palace that fills the southern end of the hill was built by the Habsburgs in the 18th century, enlarged around 1900, burned out in 1945 and rebuilt after the war. Its courtyards are free. In the north-west courtyard, the **Matthias Fountain** shows King Matthias on a hunt, with a legend about a girl named Ilonka attached to it. By the gate towards Sándor Palace, a huge bronze **Turul** — the mythical bird of the Hungarian founding legend — spreads its wings over the railings. Inside the palace are the Hungarian National Gallery and the Budapest History Museum.
+The palace that fills the southern end of the hill was built by the Habsburgs in the 18th century, enlarged around 1900, burned out in 1945 and rebuilt after the war. Its courtyards are free. In the north-west courtyard, the **Matthias Fountain** shows King Matthias on a hunt, with a legend about a girl named Ilonka attached to it. By the gate towards Sándor Palace, a huge bronze **Turul** — the mythical bird of the Hungarian founding legend — spreads its wings over the railings. Inside the palace are the Hungarian National Gallery, the Budapest History Museum and the restored St Stephen's Hall, entered through the Castle Museum.
 
 **Look for:** the Danube terrace on the east side of the palace, with a free view of the river and the Chain Bridge.
 
@@ -131,7 +131,7 @@ The palace that fills the southern end of the hill was built by the Habsburgs in
 
 ## 12. The funicular and the view over the Chain Bridge
 
-The Budavári Sikló has carried passengers between Clark Ádám tér and the palace since 1870. Even if you don't ride it, the terrace by its upper station looks straight down on the Chain Bridge, opened in 1849 as the first permanent bridge between Buda and Pest. It is a good place to end your walk.
+The Budavári Sikló first opened in 1870; destroyed in 1944, it was rebuilt and reopened in 1986. Even if you don't ride it, the terrace by its upper station looks straight down on the Chain Bridge, opened in 1849 as the first permanent bridge between Buda and Pest. It is a good place to end your walk.
 
 **Look for:** the stone lions at the Buda end of the bridge, the subject of a well-loved local joke about their tongues.
 
@@ -174,26 +174,26 @@ This is the order our audio guide follows, with stories at 25 points along the w
 - **Stopping at the bastion and turning back.** The palace and its Danube terrace are a ten-minute walk south.
 - **Missing the northern streets.** They are where the old town feels most real.
 - **Paying for the turrets at a time when they are free.** Before 9:00 and in the evening, you just walk up.
-- **Going into the church in shorts.** You will be turned away.
+- **Going into the church in shorts above the knee.** You will be turned away.
 
 ---
 
 ## FAQ
 
 **What is there to see in Buda Castle?**
-Matthias Church, Fisherman's Bastion, the Royal Palace with the National Gallery and the History Museum, the Vienna Gate and the old streets, the Mary Magdalene Tower, statues of Saint Stephen and General Hadik, Sándor Palace with its guard, the Turul bird, the caves and the funicular.
+Matthias Church, Fisherman's Bastion, the Royal Palace with the National Gallery and the History Museum, the Vienna Gate and the old streets, the Mary Magdalene Tower, statues of Saint Stephen and General Hadik, Sándor Palace, the Turul bird, the caves and the funicular.
 
 **What is the most beautiful part of Buda Castle?**
 Many visitors say the inside of Matthias Church and the view of the Parliament from Fisherman's Bastion. For a quieter kind of beauty, the northern streets around the Vienna Gate.
 
 **Is the inside of Buda Castle worth visiting?**
-The Royal Palace interior is now the National Gallery and the Budapest History Museum. They are worth it for art or history lovers; for a first visit, Matthias Church is the interior most people remember.
+The Royal Palace interior is now the National Gallery, the Budapest History Museum and St Stephen's Hall. They are worth it for art or history lovers; for a first visit, Matthias Church is the interior most people remember.
 
 **Can you see Buda Castle without paying?**
 Yes. The streets, squares, palace courtyards and the lower terraces of Fisherman's Bastion are all free and open around the clock.
 
-**Where is the changing of the guard in Buda Castle?**
-In front of Sándor Palace, the President's office, next to the upper funicular station. It takes place on the hour during the day.
+**Is there a changing of the guard in Buda Castle?**
+It used to take place on the hour in front of Sándor Palace, the President's office, next to the upper funicular station. The ceremony was suspended in August 2026, and we found no current schedule.
 
 ---
 
