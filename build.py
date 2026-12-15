@@ -37,7 +37,7 @@ TB_PRODUCT = {
 }
 TIQ_CHURCH = 'https://www.tiqets.com/{l}/matthias-church-tickets-l123104/?partner=touringbee_limited-180893&amp;tq_campaign=budacastleguide'
 GYG_CAVES = 'https://www.getyourguide.com/buda-castle-caves-l158583/?partner_id=0M4BUCG&amp;utm_medium=travel_agent'
-BKG_HOTELS = 'https://www.booking.com/searchresults.html?ss=Castle+District%2C+Budapest&amp;aid=1437498'
+BKG_HOTELS = 'https://www.booking.com/searchresults.html?ss=Castle+District%2C+Budapest&amp;dest_id=1244&amp;dest_type=district&amp;aid=1437498'
 
 # ---------------------------------------------------------------- UI strings
 T = {
