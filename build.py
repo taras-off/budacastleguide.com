@@ -310,7 +310,7 @@ def header(lang, slug, menu):
     items = '\n'.join(f'<a href="{path_for(lang, s)}">{html.escape(lbl)}</a>' for s, lbl in menu if s)
     nav = ''.join('<a%s href="%s" hreflang="%s">%s</a>' % (' class="on"' if l == lang else '', path_for(l, slug), l, l.upper()) for l in LANGS)
     return f'''<header class="top"><div class="wrap topbar">
-<a class="brand" href="{root}"><img src="/img/logo.webp" width="30" height="30" alt="">{t["brand_a"]}<span>{t["brand_b"]}</span></a>
+<a class="brand" href="{root}"><img src="/img/logo.svg" width="30" height="30" alt="Buda Castle Guide logo">{t["brand_a"]}<span>{t["brand_b"]}</span></a>
 <div class="navr"><details class="menu"><summary>{t["guides"]} ▾</summary><div class="dropdown">
 {items}
 <a class="all" href="{root}guides/">{t["all_guides"]} &rarr;</a>

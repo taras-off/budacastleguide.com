@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Buda Castle Guide">
+  <rect width="64" height="64" rx="14" fill="#0f2c4c"/>
+  <g fill="#fdf8ef">
+    <!-- lantern and dome -->
+    <path d="M32 5l1.6 6h-3.2z"/>
+    <rect x="30.6" y="10.5" width="2.8" height="3.5" rx="0.6"/>
+    <path d="M32 13.5c-4.6 0-7.4 4.4-7.4 9.5h14.8c0-5.1-2.8-9.5-7.4-9.5z"/>
+    <!-- drum -->
+    <rect x="25" y="23" width="14" height="6.5"/>
+    <!-- central block -->
+    <rect x="20" y="29.5" width="24" height="12"/>
+    <!-- wings -->
+    <rect x="9" y="33" width="11" height="8.5"/>
+    <rect x="44" y="33" width="11" height="8.5"/>
+    <!-- terrace -->
+    <rect x="7" y="41.5" width="50" height="3" rx="1"/>
+  </g>
+  <!-- windows -->
+  <g fill="#0f2c4c">
+    <rect x="27.4" y="24.6" width="1.8" height="3.4" rx="0.9"/><rect x="31.1" y="24.6" width="1.8" height="3.4" rx="0.9"/><rect x="34.8" y="24.6" width="1.8" height="3.4" rx="0.9"/>
+    <rect x="23" y="32" width="2.4" height="6" rx="1.2"/><rect x="28" y="32" width="2.4" height="6" rx="1.2"/><rect x="33.6" y="32" width="2.4" height="6" rx="1.2"/><rect x="38.6" y="32" width="2.4" height="6" rx="1.2"/>
+    <rect x="11.5" y="35" width="2" height="4" rx="1"/><rect x="15.5" y="35" width="2" height="4" rx="1"/>
+    <rect x="46.5" y="35" width="2" height="4" rx="1"/><rect x="50.5" y="35" width="2" height="4" rx="1"/>
+  </g>
+  <!-- river -->
+  <g fill="none" stroke="#0ea2e6" stroke-width="2.4" stroke-linecap="round">
+    <path d="M10 50c4-2.4 8-2.4 12 0s8 2.4 12 0 8-2.4 12 0 6 2 8 1"/>
+    <path d="M14 56c3.5-2 7-2 10.5 0s7 2 10.5 0 7-2 10.5 0"/>
+  </g>
+</svg>
