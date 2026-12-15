@@ -40,7 +40,7 @@ The two hours are the length of the audio, not the time the visit takes. With wa
 
 ## Why use an audio guide at Buda Castle
 
-**The hill is a reconstruction, and the stories are not on the walls.** Almost every building in the district was rebuilt after the Second World War. Knowing which stones are original and which facade is a careful copy turns a nice street into something you actually read. The guide points out where the medieval town still shows through.
+**Much of what you see is rebuilt, and the stories are not on the walls.** Almost every building in the district was rebuilt after the Second World War. Knowing which stones are original and which facade is a careful copy turns a nice street into something you actually read. The guide points out where the medieval town still shows through.
 
 **The crowds are concentrated in one place.** Tour groups gather in the square between Matthias Church and Fisherman's Bastion. A route that starts at the Vienna Gate lets you see the quiet north first and reach the busy middle when you have already got your bearings.
 
@@ -75,7 +75,7 @@ A few of the threads that run through the tour, without the punchlines:
 - Why a raven holding a ring appears on a church and on a king's coat of arms.
 - What links the King of Hungary to Vlad the Impaler, the prince behind the Dracula legend.
 - How a Hungarian pianist made audiences across Europe lose their heads in the 1840s.
-- How the hussar's jacket went from Hungarian national costume to the fashion of every army in Europe.
+- How the hussar's jacket went from Hungarian national costume into the uniforms of other armies.
 - Which world-famous escape artist was born in Budapest and kept it quiet.
 - Why students rub one particular part of a bronze horse before exams.
 
@@ -145,7 +145,7 @@ Charge your phone, bring earbuds, and you are set.
 
 - One earbud in, one out: you hear the story and the street.
 - Matthias Church opened at 9:00 when we checked, with hours published day by day; if you want to go inside, plan the walk so you reach it early.
-- The last stops face east over the river — late afternoon light is lovely there.
+- From the last stops you look east over the river — the late afternoon light falls on Pest.
 - If it rains, the palace courtyards have arcades and the National Gallery is next door.
 
 ---

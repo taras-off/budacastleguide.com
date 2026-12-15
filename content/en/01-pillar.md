@@ -47,7 +47,7 @@ What people come for:
 
 - **The view.** The Danube, the Chain Bridge and the Parliament across the river, from the bastion terraces and from the palace's Danube-side terrace. Both are free.
 - **Matthias Church.** Plain enough from a distance, startling inside: every wall and pillar painted with patterns in red, green and gold.
-- **Fisherman's Bastion.** A white neo-Romanesque lookout with seven towers, built around 1900 purely to frame the church and the view.
+- **Fisherman's Bastion.** A white neo-Romanesque lookout with seven towers, built on the old walls around 1900 as a frame for the church and the view.
 - **The Royal Palace.** Home to the Hungarian National Gallery and the Budapest History Museum, with large courtyards you can walk through for free.
 - **The quiet north.** Táncsics Mihály utca, Úri utca and the Vienna Gate, where many visitors never go.
 
@@ -78,7 +78,7 @@ Every one of these can be seen from the outside without a ticket. If you only pa
 
 ## Tickets: what you actually need to buy
 
-You don't need a ticket to enter Buda Castle. The district has no gate and no fee: the streets, the palace courtyards and the lower terraces of Fisherman's Bastion are open around the clock. You pay only for what has a door.
+You don't need a ticket to enter Buda Castle. The district has no gate and no fee: the streets, the palace courtyards and the lower terraces of Fisherman's Bastion are open around the clock. You pay only to go inside or up.
 
 | Ticket | Adult price | Where to buy |
 |---|---|---|
@@ -89,7 +89,7 @@ You don't need a ticket to enter Buda Castle. The district has no gate and no fe
 | Mary Magdalene Tower | 1,700 Ft | Box office or ticket.budavar.hu |
 | National Gallery, History Museum, Hospital in the Rock | See each museum's site | Online or at the door |
 
-Two details save money. The church ticket can be used on any day of the calendar year, not only on the date you pick, so you can buy it before the trip and go in whenever the queue is short. And the upper bastion turrets are free before 9:00 and after 19:00 (21:00 in summer), which is also when the light is best.
+Two details save money. The church ticket can be used on any day of the calendar year, not only on the date you pick, so you can buy it before the trip and go in whenever the queue is short. And the upper bastion turrets are free before 9:00 and after 19:00 (21:00 June–September), which is also when the light is best.
 
 Students, pensioners and children get reduced prices almost everywhere, and children under six go free at the church and the bastion. For prices of every ticket, hours and the Budapest Card question, see our full page on [Buda Castle tickets and opening hours](/buda-castle-tickets/).
 
@@ -159,7 +159,7 @@ Sleeping on Castle Hill means quiet evenings and empty streets in the morning, a
 ## Practical tips
 
 - Start at the Vienna Gate and walk south. You see the quiet streets first and reach the bastion when your eyes are ready for it.
-- Buy the Matthias Church ticket online: it is valid on any day of the year, so you can walk in at the quietest moment.
+- Buy the Matthias Church ticket online: it is valid on any day of the calendar year, so you can walk in at the quietest moment.
 - Come back after dark. The terraces are free, lit and much emptier, and the view of the Parliament at night is the one people remember.
 - Look at the walls. Many houses show a strip of unplastered medieval stone or a Gothic seat niche in the gateway.
 - Ride the funicular down, not up. Going up, the queue is longer and you arrive at the busiest end of the hill.
@@ -172,7 +172,7 @@ Sleeping on Castle Hill means quiet evenings and empty streets in the morning, a
 
 - **Thinking the castle is one building you need a ticket for.** The district is free; you buy tickets only for the church, the tower, the turrets and the museums.
 - **Seeing only the bastion and the church.** The palace terrace, the northern streets and the Vienna Gate are a few minutes away and much calmer.
-- **Paying for the upper bastion at sunset in summer.** It is free after 21:00 in summer and after 19:00 the rest of the year.
+- **Paying for the upper bastion at sunset in summer.** It is free after 21:00 from June to September and after 19:00 the rest of the year.
 - **Arriving at Matthias Church in shorts above the knee, or without checking the day's hours.** The dress code is enforced, and services or official visits can change the visiting hours.
 - **Taking the funicular up at midday.** The queue at Clark Ádám tér can be long; bus 16 is quicker and covered by a normal ticket.
 

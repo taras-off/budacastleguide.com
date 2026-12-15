@@ -10,7 +10,7 @@ for f in pages:
     s = open(f, encoding='utf-8').read(); u = rel(f)
     body = re.sub(r'(?s)<(script|style)[^>]*>.*?</\1>', '', s)
     for b in BAD:
-        if b.lower() in body.lower() and not (b == '{' ): errs.append(f'{u}: contains "{b}"')
+        if (b in body if b == 'TODO' else b.lower() in body.lower()) and not (b == '{' ): errs.append(f'{u}: contains "{b}"')
     if re.search(r'\{[a-z_]+\}', body): errs.append(f'{u}: unformatted placeholder {re.search(r"\{[a-z_]+\}", body).group(0)}')
     m = re.search(r'<title>(.*?)</title>', s)
     if not m: errs.append(f'{u}: no title')

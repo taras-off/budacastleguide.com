@@ -10,7 +10,7 @@ verified: "Prices and hours checked December 2026"
 
 # Buda Castle Tickets: Prices, Opening Hours and What Is Free
 
-**Quick answer:** There is no ticket for Buda Castle itself. The Castle District, the palace courtyards and the lower terraces of Fisherman's Bastion are free and open 24 hours a day. You pay for the inside of Matthias Church (3,400 Ft), its tower (4,000 Ft, timed slot), the upper bastion turrets during the day (1,700 Ft, card only), the funicular (4,500 Ft one way) and the museums. A ticket gets you through a door; to understand what you walk past outside, our [self-guided audio walk](#audio) tells the stories of 25 stops for €9.99.
+**Quick answer:** There is no ticket for Buda Castle itself. The Castle District, the palace courtyards and the lower terraces of Fisherman's Bastion are free and open 24 hours a day. You pay for the inside of Matthias Church (3,400 Ft), its tower (4,000 Ft, timed slot), the upper bastion turrets during the day (1,700 Ft, card only), the funicular (4,500 Ft one way) and the museums. Tickets cover the interiors and lookouts; to understand what you walk past outside, our [self-guided audio walk](#audio) tells the stories of 25 stops for €9.99.
 
 "Buda Castle tickets" is one of the most confusing searches in Budapest, because the name covers two things: the Royal Palace building and the whole walled district around it. Resellers sell "Buda Castle tickets" that turn out to be guided walks, and visitors arrive expecting a ticket gate that doesn't exist.
 
@@ -33,7 +33,7 @@ This page sorts it out: what is free, what costs money, how much, when it is ope
 | Funicular (Budavári Sikló) | 4,500 Ft one way · 5,500 Ft return | — | Not covered by transport passes |
 | Mary Magdalene Tower | 1,700 Ft | — | Paid lookout; closed 24–31 Dec |
 | Hungarian National Gallery | 5,800 Ft (permanent collection) | — | Closed Mondays (open Mon 28 Dec 2026) |
-| Budapest History Museum (Castle Museum) | See btm.hu | — | Free with Budapest Card |
+| Budapest History Museum (Castle Museum) | See the museum's ticket page | — | Free with Budapest Card |
 | St Stephen's Hall (Royal Palace) | See szentistvanterem.hu | — | Timed tickets; entrance via the Castle Museum |
 | Hospital in the Rock | See sziklakorhaz.eu | — | Guided tour only; no children under 6 |
 
@@ -76,7 +76,7 @@ Most of Fisherman's Bastion — the arcades, the stairways and the lower terrace
 | 1 October – 23 December | 9:00–19:00 | 1,700 Ft |
 | 24–31 December, 15 March, 20 August, 23 October | Free all day | — |
 
-Students, children aged 6–14 and EU seniors pay half; children under 6 go free. The kiosk takes cards only. Outside the paid hours you simply walk up.
+Students, children aged 6–14 and EU seniors pay half; children under 6 go free. The box office takes cards only, and full-price tickets are also sold online. Outside the paid hours you simply walk up.
 
 ### 4. The funicular
 
@@ -93,14 +93,14 @@ It is a short ride and it isn't covered by the normal public transport ticket or
 
 The palace houses two institutions with their own tickets:
 
-- **Hungarian National Gallery** — Hungarian art from medieval altarpieces to the 20th century. Open Tuesday to Sunday 10:00–18:00, last entry 17:00, closed Monday. The dome terrace can be visited until 17:00, weather permitting.
+- **Hungarian National Gallery** — Hungarian art from medieval altarpieces to the 20th century. Open Tuesday to Sunday 10:00–18:00, last entry 17:00, closed Monday except on some holidays. The permanent collection costs 5,800 Ft. The dome terrace can be visited until 17:00, weather permitting.
 - **Budapest History Museum – Castle Museum** — the history of the city, with the medieval royal palace remains in the basement. Its official visitor page lists it open daily 10:00–18:00, and it is free with the Budapest Card.
 
-Prices for both change with temporary exhibitions, so we link to the official pages instead of quoting a figure that may be out of date.
+Temporary exhibitions are priced separately, so check the official pages before you go. In the same building, entered through the Castle Museum, is the restored St Stephen's Hall, with its own timed tickets.
 
 ### 6. Inside the hill: the Hospital in the Rock
 
-A Second World War hospital and Cold War nuclear bunker built into the caves under the district. Visits are by guided tour only, every day 10:00–19:00, with the last tour starting at 18:00. Book a time slot in advance in summer.
+A Second World War hospital and Cold War nuclear bunker built into the caves under the district. Visits are by guided tour only, every day 10:00–19:00, with the last tour starting at 18:00; it is closed on 24, 25 and 31 December, 1 January and 1 November. Children under 6 are not admitted, and the museum does not recommend it for children under 12. Book a time slot in advance in summer.
 
 ---
 
@@ -134,7 +134,7 @@ Resellers also sell Matthias Church entry, usually bundled with a guided walk. T
 
 ## Is the Budapest Card worth it for Buda Castle?
 
-The Budapest Card is the city's official visitor pass: public transport plus free or discounted entry to many museums, for 24 to 120 hours. For the castle, the version matters. According to BKK, the city transport company, only the **72h PLUS** card adds free entry to Matthias Church and free rides on the funicular. The Budapest History Museum's Castle Museum is free with any version.
+The Budapest Card is the city's official visitor pass: public transport plus free or discounted entry to many museums, for 24 to 120 hours. For the castle, the version matters. According to BKK, the city transport company, only the **72h PLUS** card adds free entry to Matthias Church and a free funicular ride (check the current terms for how many trips it covers). The Budapest History Museum's Castle Museum is free with any version.
 
 So the card pays off if you are in Budapest for three days, use public transport and visit a few museums anyway — then Matthias Church and the funicular come free on top. For a single afternoon on Castle Hill it doesn't: most of the district costs nothing, and a church ticket is cheaper than the pass. Check the current list of included sights on the official Budapest Card pages before buying.
 
@@ -193,7 +193,7 @@ That is also the ground our audio guide covers: the stories of what you see outs
 
 - Buy the Matthias Church ticket online and use it whenever the queue is short — it is valid for one entry on any day of the calendar year.
 - Visit the bastion turrets before 9:00 or after the paid window: same view, no ticket.
-- Take a card: the bastion kiosk is card only.
+- Take a card: the bastion box office is card only.
 - Keep the funicular for the way down, when the queue at the top is usually shorter.
 - Check Mondays: the National Gallery is closed, and the funicular may be.
 
@@ -227,7 +227,7 @@ Mostly. The lower terraces are free at all times. The upper turrets cost 1,700 F
 Not for the castle alone, because most of the district is free. The 72h PLUS card includes Matthias Church and the funicular, so it can pay off over three days if you also use public transport and visit museums elsewhere in Budapest.
 
 **Is the Hungarian National Gallery open on Mondays?**
-No. It opens Tuesday to Sunday, 10:00–18:00, with last entry at 17:00.
+Normally no: it opens Tuesday to Sunday, 10:00–18:00, with last entry at 17:00. Holiday exceptions exist — on Monday 28 December 2026 it is open.
 
 **Does the TouringBee audio guide include tickets?**
 No. The €9.99 audio walk covers the outside of the district — the free part — with 25 stops and about two hours of stories. Entry tickets are bought separately.
@@ -246,7 +246,7 @@ No. The €9.99 audio walk covers the outside of the district — the free part 
 
 ## Before you buy
 
-A ticket opens the church or the museum. The rest of the hill — the streets, squares, terraces and courtyards — is free, and that is where most of the stories are.
+A ticket opens the church, the museums or the lookouts. The rest of the hill — the streets, squares, terraces and courtyards — is free, and that is where most of the stories are.
 
 [Get the Buda Castle audio guide — €9.99](#audio)
 
