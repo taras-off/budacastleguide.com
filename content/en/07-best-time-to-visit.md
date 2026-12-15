@@ -10,7 +10,7 @@ verified: "Hours checked December 2026"
 
 # Best Time to Visit Buda Castle: Season, Day and Hour
 
-**Quick answer:** Come early in the morning or late in the afternoon, on a weekday, in spring or autumn. Fisherman's Bastion faces east over the Danube, so early morning is the time for soft light over Pest and empty terraces, and its upper turrets are free before 9:00 and after 19:00 (21:00 in summer). Avoid the square by Matthias Church between about 10:00 and 16:00, and check Mondays, when the National Gallery is closed. If you walk it with our [self-guided audio tour](#audio), you choose the hour yourself — no fixed departures.
+**Quick answer:** Come early in the morning or late in the afternoon, on a weekday, in spring or autumn. Fisherman's Bastion faces east over the Danube, so early morning is the time for soft light over Pest and empty terraces, and its upper turrets are free before 9:00 and after 19:00 (21:00 from June to September). Avoid the square by Matthias Church between about 10:00 and 16:00, and check Mondays, when the National Gallery is closed. If you walk it with our [self-guided audio tour](#audio), you choose the hour yourself — no fixed departures.
 
 Buda Castle never closes, which makes timing your best tool. The district is the same at 7:00 and at 14:00; the experience is not.
 
@@ -24,13 +24,13 @@ Buda Castle never closes, which makes timing your best tool. The district is the
 | **Day** | Tuesday–Friday | Saturday afternoon |
 | **Season** | April–May, September–October | Hot July and August middays |
 | **Light** | Sunrise on the bastion; dusk for the city lights | Harsh midday sun |
-| **Free turrets** | Before 9:00 and in the evening | 9:00–19:00 (21:00 in summer) |
+| **Free turrets** | Before 9:00 and in the evening | Paid 9:00–19:00 (to 21:00 June–September) |
 
 ---
 
 ## Best time of day
 
-**Early morning (7:00–10:00).** The best hour on the hill. The bastion faces east, so the sun rises behind the Parliament and the river, and the terraces are nearly empty. The upper turrets are free until 9:00. Matthias Church opened at 9:00 when we checked, so you can be among the first inside.
+**Early morning (7:00–10:00).** The best part of the day on the hill. The bastion faces east, so the morning light comes up over Pest and the river, and the terraces are nearly empty. The upper turrets are free until 9:00. Matthias Church opened at 9:00 when we checked, so you can be among the first inside.
 
 **Midday (10:00–16:00).** Tour groups arrive, the queue at the funicular grows, and the square in front of the church gets crowded. Spend this part of the day in the northern streets, the palace courtyards or a museum.
 
@@ -153,7 +153,7 @@ Fisherman's Bastion for the classic view of the Parliament in evening light; the
 
 ---
 
-## Pick your hour
+## Start when it suits you
 
 The audio walk starts whenever you do: at the Vienna Gate in the early morning or in the evening light. 25 stops, about two hours of stories, offline.
 
