@@ -12,7 +12,7 @@ verified: "Checked December 2026"
 
 **Quick answer:** The highlights of Buda Castle are Matthias Church, Fisherman's Bastion, the Royal Palace with its courtyards and Danube terrace, the Vienna Gate and the old streets around it, the Mary Magdalene Tower, the statue of Saint Stephen, the Hadik statue, Sándor Palace, the Turul bird and the funicular. All of them can be seen from outside for free. They are listed here in the order you meet them walking from north to south. Our [self-guided audio walk](#audio) covers the same ground in its own order and tells the stories at 25 stops.
 
-Castle Hill is compact but dense. In three hours you pass medieval doorways, a coronation church, a lookout built for a millennium celebration, a palace rebuilt twice and statues with stories that range from heroic to frankly silly. The trick is knowing what you are looking at.
+Castle Hill is compact but dense. In three hours you pass medieval doorways, a coronation church, a turn-of-the-century lookout on the old walls, a palace rebuilt twice and statues with stories that range from heroic to frankly silly. The trick is knowing what you are looking at.
 
 Here are twelve places worth stopping at, with what to look for at each and whether it costs anything.
 
@@ -20,7 +20,7 @@ Here are twelve places worth stopping at, with what to look for at each and whet
 
 ## The highlights at a glance
 
-| # | Sight | Area | Free from outside | Inside |
+| # | Sight | Area | Free to see | Paid |
 |---|---|---|---|---|
 | 1 | Vienna Gate | North | Yes | — |
 | 2 | Old streets and medieval niches | North | Yes | — |
@@ -47,7 +47,7 @@ The northern entrance to the walled district, on Bécsi kapu tér. The present g
 
 ## 2. The old streets and their medieval niches
 
-Táncsics Mihály utca, Fortuna utca and Úri utca run the length of the northern hill. The houses look baroque, and most were rebuilt after 1945, but look into the gateways: many have rows of Gothic seat niches in the walls, where servants once waited, and patches of unplastered medieval stone left visible on purpose.
+Táncsics Mihály utca, Fortuna utca and Úri utca run the length of the northern hill. The houses look baroque, and most were rebuilt after 1945, but look into the gateways: many have rows of Gothic seat niches in the walls, and patches of unplastered medieval stone left visible on purpose.
 
 **Look for:** pointed stone niches inside open gateways, and plaques with the year a house was rebuilt.
 
@@ -65,9 +65,9 @@ A lone Gothic tower on Kapisztrán tér. The church it belonged to was badly dam
 
 The Church of Our Lady of Buda, where Franz Joseph was crowned King of Hungary in 1867. Its present look comes from Frigyes Schulek's restoration in the late 19th century: a lace-like spire and a roof of coloured Zsolnay tiles outside, and inside, walls painted from floor to vault in patterns and figures. If you pay for one interior on the hill, make it this one.
 
-**Look for:** a raven holding a ring on the small stair turret by the Bride's Gate on the south side — the emblem of King Matthias, after whom the church is popularly named.
+**Look for:** a raven holding a ring on the small stair turret by the Bride's Gate on the south side. The church is popularly named after King Matthias, and the raven belongs to his story.
 
-*Ticket: 3,400 Ft. Tower: 4,000 Ft, 197 steps. Knees and shoulders covered.*
+*Ticket: 3,400 Ft. Tower: 4,000 Ft, 197 steps. Shoulders covered, clothing to the knee.*
 
 ---
 
@@ -99,15 +99,15 @@ The bronze equestrian statue between the church and the bastion shows Stephen I,
 
 ## 8. The Hadik statue
 
-An equestrian statue of András Hadik, the hussar general who famously took Berlin for a day in 1757. Locals know it for another reason: the horse's bronze is rubbed shiny in one very particular place by students hoping for luck in their exams. Walk round the back and you will see which.
+An equestrian statue of András Hadik, the hussar general who famously took Berlin for a day in 1757. Locals know it for another reason, which has to do with students and exams — it is one of the stories our audio guide tells on the spot.
 
-**Look for:** the shiniest part of the horse.
+**Look for:** the hussar's fur-trimmed cloak and the horse caught mid-stride.
 
 ---
 
 ## 9. Under the hill: the caves and the Hospital in the Rock
 
-The ridge is honeycombed with natural caves and cellars, several kilometres in total. Two ways in: the **Hospital in the Rock**, a wartime hospital and Cold War nuclear bunker visited by guided tour (daily 10:00–19:00, last tour 18:00), and the cave tours in the **Labyrinth**, which plays on the legend that a certain Wallachian prince was once held prisoner here.
+The ridge is honeycombed with natural caves and cellars, several kilometres in total. Three separate visits take you underground, each with its own ticket and entrance: the **Hospital in the Rock**, a wartime hospital and Cold War nuclear bunker visited by guided tour (daily 10:00–19:00, last tour 18:00, no children under 6); the **Buda Castle Labyrinth**, a themed walk through the cellars that plays on the legend that a certain Wallachian prince was once held prisoner here; and the **Buda Castle Cave**, a guided cave tour run by the Duna–Ipoly National Park. Check which one you are booking, and where it meets.
 
 **Look for:** the entrance to the Hospital in the Rock on Lovas út, on the western side of the hill.
 
@@ -147,7 +147,7 @@ The Budavári Sikló first opened in 1870; destroyed in 1944, it was rebuilt and
 4. Sándor Palace → Royal Palace courtyards → Danube terrace
 5. Funicular or the steps down to the Chain Bridge
 
-This is the order our audio guide follows, with stories at 25 points along the way. For timing and where the crowds are, see [how to visit Buda Castle](/how-to-visit-buda-castle/).
+Our audio guide starts and ends at the same places but takes its own order in between, with stories at 25 stops. For timing and where the crowds are, see [how to visit Buda Castle](/how-to-visit-buda-castle/).
 
 ---
 
@@ -165,7 +165,7 @@ This is the order our audio guide follows, with stories at 25 points along the w
 - See Matthias Church early, before the groups.
 - Come back after dark for the lit bastion and the Parliament across the river.
 - Look into open gateways in the old streets — the medieval niches are inside.
-- Time your walk past Sándor Palace for the top of the hour.
+- Look up at Matthias Church's roof from different sides: the Zsolnay tiles change colour with the light.
 
 ---
 
