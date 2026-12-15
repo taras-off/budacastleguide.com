@@ -12,9 +12,9 @@ verified: "Checked December 2026"
 
 **Quick answer:** Choose a live guided tour if you want to ask questions, like walking in a group, or want a guide to take you into Matthias Church. Choose a self-guided audio walk if you want to set your own start time and pace, see the whole hill rather than the busy middle, and pay less. Our [Buda Castle audio guide](#audio) covers 25 stops from the Vienna Gate to the Chain Bridge view, with about two hours of audio, for €9.99. Walking with only a map is free, but you will miss most of the stories.
 
-There is no wrong way to see Buda Castle. The district is free, open all day and night, and small enough to walk in a morning. The question is how much you want to understand of what you see, and how much structure you want around it.
+There is no wrong way to see Buda Castle. The district is free, open all day and night, and small enough to walk in a morning. The question is how much you want to understand of what you see, and whether you prefer a group or your own pace.
 
-This page compares the three options honestly, including when we would recommend a live guide over our own audio guide.
+This page compares the three options, including when we would recommend a live guide over our own audio guide.
 
 ---
 
@@ -22,7 +22,7 @@ This page compares the three options honestly, including when we would recommend
 
 | | On your own with a map | Self-guided audio walk | Live guided tour |
 |---|---|---|---|
-| **Cost** | Free | €9.99 per purchase | Per person, usually several times more |
+| **Cost** | Free | €9.99 per purchase | Per person |
 | **Start time** | Any | Any | Fixed departures |
 | **Pace** | Yours | Yours | The group's |
 | **Stories and context** | Only what you read | At every stop | At every stop |
@@ -72,7 +72,7 @@ Things to check before booking:
 - **Group size and language.** Small groups are noticeably better on the crowded bastion.
 - **Meeting point.** Most start at the Holy Trinity Column in front of Matthias Church.
 
-If a live guide suits you, GetYourGuide lists many [Buda Castle tours](https://www.getyourguide.com/buda-castle-l3691/?partner_id=0M4BUCG&utm_medium=travel_agent) with reviews, including evening and cave tours.
+A live guide also makes sense for one specific part of the hill. Underground, for example, you need one anyway: GetYourGuide lists [guided cave tours under Castle Hill](https://www.getyourguide.com/buda-castle-caves-l158583/?partner_id=0M4BUCG&utm_medium=travel_agent) with reviews.
 
 ---
 
@@ -101,7 +101,7 @@ For a couple, the difference grows: a guided tour is priced per person, while a 
 | Like walking in company | Live guide |
 | Are on a budget | Audio walk or on your own |
 
-Our honest view: if you love questions and conversation, a good live guide is hard to beat. If you prefer your own rhythm — which on a hill where the crowds come in waves is a real advantage — the audio walk gives you the same kind of stories for a fraction of the price.
+Our honest view: if you love questions and conversation, a good live guide is hard to beat. If you prefer your own rhythm — which on a hill where the crowds come in waves is a real advantage — the audio walk tells you the story at each stop for €9.99 per purchase.
 
 ---
 
@@ -117,7 +117,7 @@ Some visitors take a live guided tour of something specific — the Hospital in 
 - For a live tour, read what the price includes before you book.
 - For the audio walk, download it on Wi-Fi and bring earbuds.
 - Wear flat shoes: cobbles and steps either way.
-- Buy the Matthias Church ticket online if your tour doesn't include it — it is valid any day of the year.
+- Buy the Matthias Church ticket online if your tour doesn't include it — it is valid on any day of the calendar year.
 
 ---
 
