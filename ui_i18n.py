@@ -11,7 +11,7 @@ FAQ_H = {'en': 'FAQ', 'ru': 'Вопросы и ответы', 'es': 'Preguntas f
 # ---------------------------------------------------------------- RU
 TIQ_CHURCH_L = 'https://www.tiqets.com/{l}/matthias-church-tickets-l123104/?partner=touringbee_limited-180893&amp;tq_campaign=budacastleguide'
 GYG_CAVES_L = 'https://www.getyourguide.com/{l}-{l}/buda-castle-caves-l158583/?partner_id=0M4BUCG&amp;utm_medium=travel_agent'
-BKG_HOTELS_L = 'https://www.booking.com/searchresults.{l}.html?ss=Castle+District%2C+Budapest&amp;dest_id=1244&amp;dest_type=district&amp;aid=1437498'
+BKG_HOTELS_L = 'https://www.booking.com/searchresults.{l}.html?ss=Castle+District%2C+Budapest&amp;dest_id=1244&amp;dest_type=district&amp;aid=1437498&amp;label=budacastleguide'
 
 T_EXTRA['ru'] = dict(brand_a='Buda Castle', brand_b='Guide', guides='Статьи', all_guides='Все статьи',
    buy='Купить аудиогид — €9,99', buy_short='Купить €9,99', trips_btn='Билеты в церковь Матьяша', trips_url=TIQ_CHURCH_L.format(l='ru'),
