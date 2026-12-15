@@ -10,9 +10,9 @@ verified: "Hours and prices checked December 2026"
 
 # How to Visit Buda Castle: A Plan for Your Half Day on Castle Hill
 
-**Quick answer:** Come up by bus 16A or 116 from Széll Kálmán tér to the Vienna Gate, walk the hill north to south, go inside Matthias Church early, see Fisherman's Bastion's terraces, cross to the Royal Palace and ride the funicular down to the Chain Bridge. Allow three to four hours. Our [Buda Castle audio walk](#audio) follows exactly this direction, with 25 stops and about two hours of stories, so you always know what you are looking at.
+**Quick answer:** Come up by bus 16A or 116 from Széll Kálmán tér to the Vienna Gate, walk the hill north to south, go inside Matthias Church early, see Fisherman's Bastion's terraces, cross to the Royal Palace and ride the funicular down to the Chain Bridge. Allow three to four hours. Our [Buda Castle audio walk](#audio) runs the same way, from the Vienna Gate to the Chain Bridge view, with 25 stops and about two hours of stories, so you always know what you are looking at.
 
-Most visitors do Buda Castle backwards. They ride the funicular up, land at the palace, walk ten minutes to the bastion, join the crowd for a photo and leave. They see the busiest third of the hill and miss the rest.
+From the upper funicular station, many people walk straight to the bastion, take a photo with the crowd and leave. If you start at the Vienna Gate instead, you see the quiet northern streets on the way and reach the bastion with the whole hill behind you.
 
 This page is the plan we would give a friend: where to start, which way to walk, what to pay for, how long to stay and what to skip.
 
@@ -101,7 +101,7 @@ The crowd on Castle Hill is not spread evenly. It is concentrated in a few place
 - **The funicular's lower station** at Clark Ádám tér, especially late morning.
 - **The Matthias Church ticket office**, late morning.
 
-Ways around it: buy the church ticket online (it is valid any day in the year), take the bus instead of the funicular up, see the bastion before 10:00 or after 17:00, and spend the middle of the day in the northern streets or the palace courtyards.
+Ways around it: buy the church ticket online (it is valid for one entry on any day of the calendar year), take the bus instead of the funicular up, see the bastion before 10:00 or after 17:00, and spend the middle of the day in the northern streets or the palace courtyards.
 
 ---
 
@@ -131,7 +131,7 @@ Children usually like the castle more than adults expect: the bastion's turrets 
 
 ## Visiting with limited mobility
 
-The top of the hill is fairly flat once you are up, but the surfaces are cobbled and uneven. The best way up without steps is bus 16, 16A or 116; the funicular is another option. Matthias Church's tower and the bastion's upper turrets are reached only by stairs. Check access details with the museums directly before you go.
+The top of the hill is fairly flat once you are up, but the surfaces are cobbled and uneven. The most reliable way up without steps is bus 16, 16A or 116. The Budapest tourist office also describes a route from the Várkert Bazár by the river, with lifts up towards the palace. Matthias Church's tower and the bastion's upper turrets are reached only by stairs. Check access details with the museums directly before you go.
 
 ---
 
@@ -139,7 +139,7 @@ The top of the hill is fairly flat once you are up, but the surfaces are cobbled
 
 - Wear flat, closed shoes: the cobbles are polished and slippery when wet.
 - Dress for the church: shoulders covered, trousers or skirt to the knee.
-- Take a card for the bastion kiosk.
+- Take a card for the bastion box office.
 - Download your audio guide or maps on Wi-Fi beforehand.
 - Check whether you are visiting on a Monday: the National Gallery is closed and the funicular may stop for maintenance.
 
@@ -173,7 +173,7 @@ Yes. The district is open around the clock and the bastion terraces are free and
 Yes. The bastion turrets and the caves are popular with children. The Hospital in the Rock admits no children under 6 and does not recommend it under 12. Cobbles and steps make a carrier easier than a pushchair.
 
 **Do I need to book anything in advance?**
-Not for the district. A Matthias Church tower slot and a Hospital in the Rock tour are worth booking in high season; the church ticket itself is valid any day of the year.
+Not for the district. A Matthias Church tower slot and a Hospital in the Rock tour are worth booking in high season; the church ticket itself is valid on any day of the calendar year.
 
 ---
 
