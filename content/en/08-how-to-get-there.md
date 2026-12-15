@@ -37,7 +37,7 @@ Bus 16 runs between **Deák Ferenc tér** in central Pest and **Széll Kálmán 
 
 From **Széll Kálmán tér** (metro M2, trams 4 and 6) buses 16A and 116 climb straight to **Bécsi kapu tér** and continue through the district to **Dísz tér**. This is the best start if you want to walk the hill north to south.
 
-All these buses accept normal BKK tickets and passes. Diversions happen during events, so check the BKK app or bkk.hu on the day.
+All these buses accept normal BKK tickets and passes. Diversions happen during events, so check the BudapestGO app or [bkk.hu](https://bkk.hu/en/) on the day.
 
 ---
 
@@ -60,7 +60,7 @@ Our tip: ride it **down**, at the end of your visit. The queue at the lower stat
 
 **1. From Clark Ádám tér.** Paths and steps beside the funicular climb to the palace in about 15 minutes, with views over the Chain Bridge opening up as you go. Steep but short.
 
-**2. From the Várkert Bazár.** The restored castle garden bazaar on the riverbank, south of the Chain Bridge, has stairways and garden paths up to the palace. Bus 16 also has a stop at Palota út by the lift up from the bazaar.
+**2. From the Várkert Bazár.** The restored castle garden bazaar on the riverbank, south of the Chain Bridge, has stairways and garden paths up to the palace. A separate approach on the western side starts at the Palota út, gyorslift bus stop, where lifts take you up towards the palace's Csikós courtyard.
 
 **3. From Széll Kálmán tér.** About 15 minutes uphill along Várfok utca to the Vienna Gate — the natural start for a north-to-south walk.
 
@@ -84,13 +84,13 @@ A good plan: **ride up, walk down**. Take the bus to the top, walk the hill, the
 - **Keleti station:** metro M2 to Széll Kálmán tér, then bus 16A or 116.
 - **Nyugati station:** tram 4 or 6 to Széll Kálmán tér, then bus 16A or 116.
 - **Déli station:** walk to Széll Kálmán tér (one metro stop on M2), then bus 16A or 116.
-- **Budapest Airport:** the 100E airport bus to Deák Ferenc tér, then bus 16. The 100E needs its own airport ticket; check bkk.hu for the current fare.
+- **Budapest Airport:** the 100E airport bus to Deák Ferenc tér, then bus 16. The 100E needs its own ticket (2,500 Ft when we checked); check bkk.hu for the current fare.
 
 ---
 
 ## By car
 
-Most of the Castle District is closed to visitors' cars. Park below the hill in one of the paid car parks in Buda and come up by bus or on foot. Parking on the hill itself is reserved for residents and permit holders.
+Most of the Castle District is closed to visitors' cars. Park below the hill in one of the paid car parks in Buda and come up by bus or on foot. Parking on the hill itself is reserved for residents and permit holders. The district's operator publishes separate rules for short drop-offs without a permit; check [bvu.budavar.hu](https://bvu.budavar.hu/parkolas) before driving up.
 
 ---
 
@@ -102,13 +102,13 @@ A taxi can drop you at the edge of the district or at Dísz tér, depending on c
 
 ## Accessibility
 
-The buses and the funicular are the step-free ways up. On the hill itself, surfaces are cobbled and uneven, and several sights (the church tower, the upper bastion turrets) are reached only by stairs. Check access details with each museum directly.
+The buses are the most reliable step-free way up; the Budapest tourist office also describes a route from the Várkert Bazár with lifts towards the palace. On the hill itself, surfaces are cobbled and uneven, and several sights (the church tower, the upper bastion turrets) are reached only by stairs. Check access details with each museum directly.
 
 ---
 
 ## Practical tips
 
-- Buy your BKK ticket or pass before boarding, or use the BKK app.
+- Buy your BKK ticket or pass before boarding, or in the BudapestGO app.
 - For a north-to-south walk, get off at Bécsi kapu tér.
 - For the palace and the funicular, get off at Dísz tér.
 - Check the funicular on Mondays; bus 16 runs every day.
@@ -118,7 +118,7 @@ The buses and the funicular are the step-free ways up. On the hill itself, surfa
 
 ## Common mistakes
 
-- **Taking the funicular up at midday.** Long queue, and the bus does the same climb on a normal ticket.
+- **Taking the funicular up at midday.** Long queue, while bus 16 stops near the palace on a normal ticket.
 - **Driving up.** Most of the district is closed to visitors' cars.
 - **Getting off at the first stop and walking back.** Pick the stop that matches where you want to start.
 - **Expecting a transport pass to cover the funicular.** It doesn't, except the Budapest Card 72h PLUS.
@@ -131,7 +131,7 @@ The buses and the funicular are the step-free ways up. On the hill itself, surfa
 Bus 16 from Deák Ferenc tér or bus 16A/116 from Széll Kálmán tér. Both stop inside the Castle District and accept normal BKK tickets.
 
 **Which bus goes to Buda Castle?**
-Bus 16 (Deák Ferenc tér – Széll Kálmán tér) and buses 16A and 116 (Széll Kálmán tér – Dísz tér). They stop at Bécsi kapu tér, Szentháromság tér and Dísz tér.
+Bus 16 (Deák Ferenc tér – Széll Kálmán tér), and buses 16A and 116, which climb from Széll Kálmán tér into the district. They stop at Bécsi kapu tér, Szentháromság tér and Dísz tér.
 
 **How much is the Buda Castle funicular?**
 4,500 Ft one way and 5,500 Ft return for adults, checked December 2026. It runs 08:00–22:00.
