@@ -132,12 +132,12 @@ A live guide is the better choice if you love asking questions or want someone t
 
 ## How to use the app
 
-1. **Buy the guide** on this page. You receive an email with activation instructions within a few minutes.
-2. **Install the TouringBee app** on iOS or Android and activate the tour.
+1. **Buy the guide** on this page. The booking form asks for a date and shows a "meeting point": there is no guide waiting for you, the meeting point is simply where the walk starts. The activation email arrives within a few minutes.
+2. **Install the TouringBee app** from the [App Store](https://apps.apple.com/app/id1415705651) or [Google Play](https://play.google.com/store/apps/details?id=com.ae.touringbee) and activate the tour.
 3. **Download it on Wi-Fi** before you go. After that, map, GPS and audio work without a connection.
 4. **At the Vienna Gate**, open the tour and press play at the first stop. The map shows you the way to the next one.
 
-Charge your phone, bring earbuds, and you are set.
+Charge your phone, bring earbuds, and you are set. Can't find the email? Look up your order on the [TouringBee activation page](https://touringbee.com/booking) or ask [TouringBee support](https://touringbee.com/help/).
 
 ---
 

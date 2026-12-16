@@ -162,9 +162,7 @@ Wer auf dem Burgberg schläft, hat ruhige Abende und leere Gassen am Morgen – 
 - Kaufen Sie das Ticket für die Matthiaskirche online: Es gilt an jedem Tag des Kalenderjahres, Sie gehen also im ruhigsten Moment hinein.
 - Kommen Sie nach Einbruch der Dunkelheit wieder. Die Terrassen sind frei, beleuchtet und viel leerer, und das nächtliche Parlament ist das Bild, das bleibt.
 - Schauen Sie auf die Mauern. Viele Häuser zeigen einen Streifen unverputzten mittelalterlichen Stein oder eine gotische Sitznische in der Toreinfahrt.
-- Fahren Sie mit der Standseilbahn hinunter, nicht hinauf. Bergauf ist die Schlange länger, und Sie kommen am vollsten Ende an.
 - Für den kleinen Hunger: Als wir dort waren, kostete der Strudel an den Kiosken bei der Bastei etwa doppelt so viel wie bei Budavári Rétesvár, einer kleinen Strudelbäckerei zwei Gassen weiter.
-- Oder lassen Sie die Standseilbahn ganz weg: mit dem Bus hinauf und durch die Gassen von Víziváros hinunter zum Fluss.
 
 ---
 

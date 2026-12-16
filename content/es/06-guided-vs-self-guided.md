@@ -72,7 +72,7 @@ Qué comprobar antes de reservar:
 - **Tamaño del grupo e idioma.** En el bastión abarrotado, un grupo pequeño se nota mucho.
 - **Punto de encuentro.** Casi todos salen de la columna de la Santísima Trinidad, frente a la iglesia de Matías.
 
-Un guía también tiene sentido para una parte concreta de la colina. Bajo tierra, por ejemplo, lo necesitas igualmente: GetYourGuide tiene [visitas guiadas a las cuevas bajo la colina del Castillo](https://www.getyourguide.com/buda-castle-caves-l158583/?partner_id=0M4BUCG&utm_medium=travel_agent) con opiniones.
+Un guía también tiene sentido para una parte concreta de la colina. Bajo tierra, por ejemplo, lo necesitas igualmente: GetYourGuide tiene [visitas guiadas a las cuevas bajo la colina del Castillo](https://www.getyourguide.com/buda-castle-caves-l158583/?partner_id=0M4BUCG&utm_medium=travel_agent) con opiniones (enlace de afiliado: podemos recibir una comisión).
 
 ---
 

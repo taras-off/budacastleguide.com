@@ -33,7 +33,7 @@ Voici douze endroits où s'arrêter, avec ce qu'il faut y regarder et ce que ça
 | 9 | Sous la colline : grottes et Hôpital dans la roche | Centre | Les entrées | Visites guidées |
 | 10 | Palais Sándor | Sud | L'extérieur | Rares journées portes ouvertes |
 | 11 | Palais royal, fontaine Matthias, Turul | Sud | Les cours | Musées |
-| 12 | Funiculaire et vue sur le pont aux Chaînes | Sud | La vue | 4 500 Ft l'aller |
+| 12 | Funiculaire et vue sur le pont des Chaînes | Sud | La vue | 4 500 Ft l'aller |
 
 ---
 
@@ -63,7 +63,7 @@ Une tour gothique isolée sur Kapisztrán tér. L'église dont elle faisait part
 
 ## 4. L'église Matthias
 
-L'église Notre-Dame de Buda, où François-Joseph fut couronné roi de Hongrie en 1867. Son aspect actuel vient de la restauration de Frigyes Schulek à la fin du XIXe siècle : dehors, une flèche en dentelle et un toit de tuiles Zsolnay colorées ; dedans, des murs peints du sol à la voûte. Si vous ne payez qu'un intérieur sur la colline, choisissez celui-ci.
+L'église Notre-Dame de Buda, où François-Joseph a été couronné roi de Hongrie en 1867. Son aspect actuel vient de la restauration de Frigyes Schulek à la fin du XIXe siècle : dehors, une flèche en dentelle et un toit de tuiles Zsolnay colorées ; dedans, des murs peints du sol à la voûte. Si vous ne payez qu'un intérieur sur la colline, choisissez celui-ci.
 
 **À regarder :** un corbeau tenant une bague sur la petite tourelle d'escalier près de la porte des Mariées, côté sud. L'église doit son nom populaire au roi Matthias, et le corbeau fait partie de son histoire.
 
@@ -99,7 +99,7 @@ La statue équestre en bronze entre l'église et le bastion représente Étienne
 
 ## 8. La statue de Hadik
 
-Une statue équestre d'András Hadik, le général de hussards qui prit Berlin pour une journée en 1757. Les habitants la connaissent pour une autre raison, qui a à voir avec les étudiants et leurs examens : c'est l'une des histoires que notre audioguide raconte sur place.
+Une statue équestre d'András Hadik, le général de hussards qui a pris Berlin pour une journée en 1757. Les habitants la connaissent pour une autre raison, qui a à voir avec les étudiants et leurs examens : c'est l'une des histoires que notre audioguide raconte sur place.
 
 **À regarder :** la pelisse bordée de fourrure du hussard et le cheval saisi en plein pas.
 
@@ -117,7 +117,7 @@ La crête est criblée de grottes naturelles et de caves, sur plusieurs kilomèt
 
 Un palais néoclassique du début du XIXe siècle, aujourd'hui siège de la présidence hongroise. Gravement endommagé en 1945, il a été conservé comme une coque, avec un toit posé sur les murs, puis restauré en 2002. Une relève de la garde avait lieu ici toutes les heures, mais elle a été suspendue en août 2026 et nous n'avons trouvé aucun horaire à jour.
 
-**À regarder :** la vue plongeante sur le pont aux Chaînes depuis la terrasse voisine.
+**À regarder :** la vue plongeante sur le pont des Chaînes depuis la terrasse voisine.
 
 ---
 
@@ -125,13 +125,13 @@ Un palais néoclassique du début du XIXe siècle, aujourd'hui siège de la pré
 
 Le palais qui occupe l'extrémité sud de la colline a été bâti par les Habsbourg au XVIIIe siècle, agrandi vers 1900, incendié en 1945 et reconstruit après la guerre. Ses cours sont gratuites. Dans la cour nord-ouest, la **fontaine Matthias** montre le roi Matthias à la chasse, avec une légende sur une jeune fille nommée Ilonka. Près de la porte vers le palais Sándor, un immense **Turul** de bronze — l'oiseau mythique de la légende fondatrice hongroise — déploie ses ailes au-dessus de la grille. À l'intérieur du palais : la Galerie nationale hongroise, le Musée d'histoire de Budapest et la salle Saint-Étienne restaurée, accessible par le Musée du château.
 
-**À regarder :** la terrasse côté est du palais, au-dessus du Danube, avec une vue gratuite sur le fleuve et le pont aux Chaînes.
+**À regarder :** la terrasse côté est du palais, au-dessus du Danube, avec une vue gratuite sur le fleuve et le pont des Chaînes.
 
 ---
 
-## 12. Le funiculaire et la vue sur le pont aux Chaînes
+## 12. Le funiculaire et la vue sur le pont des Chaînes
 
-Le Budavári Sikló a ouvert en 1870 ; détruit en 1944, il a été reconstruit et remis en service en 1986. Même sans le prendre, la terrasse de sa station haute domine directement le pont aux Chaînes, inauguré en 1849 comme premier pont permanent entre Buda et Pest. Un bel endroit pour finir la balade.
+Le Budavári Sikló a ouvert en 1870 ; détruit en 1944, il a été reconstruit et remis en service en 1986. Même sans le prendre, la terrasse de sa station haute domine directement le pont des Chaînes, inauguré en 1849 comme premier pont permanent entre Buda et Pest. Un bel endroit pour finir la balade.
 
 **À regarder :** les lions de pierre côté Buda, héros d'une blague locale très appréciée sur leur langue.
 
@@ -145,7 +145,7 @@ Le Budavári Sikló a ouvert en 1870 ; détruit en 1944, il a été reconstruit
 2. Église Matthias → colonne de la Sainte-Trinité → bastion des Pêcheurs → saint Étienne
 3. Statue de Hadik → rues du centre et entrée de l'hôpital
 4. Palais Sándor → cours du Palais royal → terrasse sur le Danube
-5. Funiculaire ou escalier jusqu'au pont aux Chaînes
+5. Funiculaire ou escalier jusqu'au pont des Chaînes
 
 Notre audioguide commence et finit aux mêmes endroits, mais suit son propre ordre entre les deux, avec des récits à 25 arrêts. Pour les horaires et la foule, voyez [comment visiter le château de Buda](/how-to-visit-buda-castle/).
 

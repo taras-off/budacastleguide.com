@@ -72,7 +72,7 @@ Vor dem Buchen prüfen:
 - **Gruppengröße und Sprache.** Auf der vollen Bastei macht eine kleine Gruppe einen spürbaren Unterschied.
 - **Treffpunkt.** Die meisten beginnen an der Dreifaltigkeitssäule vor der Matthiaskirche.
 
-Eine Führung lohnt sich auch für einen bestimmten Teil des Hügels. Unter die Erde kommen Sie ohnehin nur mit Guide: GetYourGuide listet [Höhlenführungen unter dem Burgberg](https://www.getyourguide.com/buda-castle-caves-l158583/?partner_id=0M4BUCG&utm_medium=travel_agent) mit Bewertungen.
+Eine Führung lohnt sich auch für einen bestimmten Teil des Hügels. Unter die Erde kommen Sie ohnehin nur mit Guide: GetYourGuide listet [Höhlenführungen unter dem Burgberg](https://www.getyourguide.com/buda-castle-caves-l158583/?partner_id=0M4BUCG&utm_medium=travel_agent) mit Bewertungen (Partnerlink: Wir erhalten eventuell eine Provision).
 
 ---
 

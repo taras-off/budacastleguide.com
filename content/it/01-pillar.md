@@ -162,9 +162,7 @@ Dormire sulla collina del Castello vuol dire serate tranquille e vie vuote al ma
 - Compra online il biglietto della chiesa di Mattia: vale qualsiasi giorno dell'anno solare, così entri nel momento più tranquillo.
 - Torna dopo il tramonto. Le terrazze sono gratis, illuminate e molto più vuote, e il Parlamento di notte è l'immagine che resta.
 - Guarda i muri. Molte case mostrano una fascia di pietra medievale senza intonaco o una nicchia gotica per sedersi nell'androne.
-- Scendi in funicolare, non salire. In salita la coda è più lunga e arrivi all'estremità più affollata.
 - Per uno spuntino: quando ci siamo stati, lo strudel dei chioschi del bastione costava circa il doppio che da Budavári Rétesvár, una piccola bottega a un paio di vie di distanza.
-- Oppure salta la funicolare: sali in bus e scendi per le stradine di Víziváros fino al fiume.
 
 ---
 

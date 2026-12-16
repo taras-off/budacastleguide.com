@@ -72,7 +72,7 @@ Cosa controllare prima di prenotare:
 - **Dimensione del gruppo e lingua.** Sul bastione affollato, un gruppo piccolo fa la differenza.
 - **Punto d'incontro.** Quasi tutti partono dalla colonna della Santissima Trinità davanti alla chiesa di Mattia.
 
-Una guida ha senso anche per una parte precisa della collina. Sottoterra, per esempio, serve comunque: GetYourGuide propone [visite guidate alle grotte sotto la collina del Castello](https://www.getyourguide.com/buda-castle-caves-l158583/?partner_id=0M4BUCG&utm_medium=travel_agent), con recensioni.
+Una guida ha senso anche per una parte precisa della collina. Sottoterra, per esempio, serve comunque: GetYourGuide propone [visite guidate alle grotte sotto la collina del Castello](https://www.getyourguide.com/buda-castle-caves-l158583/?partner_id=0M4BUCG&utm_medium=travel_agent), con recensioni (link di affiliazione: potremmo ricevere una commissione).
 
 ---
 

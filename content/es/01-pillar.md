@@ -162,9 +162,7 @@ Dormir en la colina del Castillo es tener noches tranquilas y calles vacías por
 - Compra la entrada de la iglesia de Matías online: vale cualquier día del año natural, así que entras en el momento más tranquilo.
 - Vuelve de noche. Las terrazas son gratis, están iluminadas y mucho más vacías, y el Parlamento iluminado es la imagen que se queda.
 - Mira los muros. Muchas casas dejan ver una franja de piedra medieval sin revocar o un nicho gótico para sentarse en el zaguán.
-- Baja en funicular, no subas. Para subir la cola es más larga y llegas al extremo más concurrido.
 - Para picar: cuando fuimos, el strudel de los quioscos del bastión costaba casi el doble que en Budavári Rétesvár, una pequeña tienda de strudel a un par de calles.
-- O sáltate el funicular: sube en autobús y baja callejeando por Víziváros hasta el río.
 
 ---
 

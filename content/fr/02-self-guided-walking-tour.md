@@ -1,7 +1,7 @@
 ---
 slug: /buda-castle-self-guided-walking-tour/
 seo_title: "Audioguide du château de Buda en autonomie | TouringBee"
-meta: "Visitez le château de Buda à votre rythme avec un audioguide GPS : 25 arrêts de la porte de Vienne au pont aux Chaînes, carte hors ligne, 9,99 €."
+meta: "Visitez le château de Buda à votre rythme avec un audioguide GPS : 25 arrêts de la porte de Vienne au pont des Chaînes, carte hors ligne, 9,99 €."
 h1: "Audioguide du château de Buda : toute la colline à votre rythme"
 primary_keyword: "audioguide château de Buda"
 secondary: "visite château de Buda en autonomie, balade château de Buda, château de Buda sans guide"
@@ -10,7 +10,7 @@ verified: "Données produit vérifiées sur touringbee.com en décembre 2026"
 
 # Audioguide du château de Buda : toute la colline à votre rythme
 
-**En bref :** Une balade audioguidée est le moyen le plus simple de voir toute la colline du Château, et pas seulement la place de l'église Matthias. Notre [audioguide du château de Buda](#audio) fonctionne sur votre téléphone : 25 arrêts de la porte de Vienne à la vue sur le pont aux Chaînes, environ deux heures d'audio, une carte GPS hors ligne et sept langues, pour 9,99 € avec un an d'accès. Vous lancez chaque récit vous-même : pause café, visite de l'église ou arrêt sauté, c'est vous qui décidez.
+**En bref :** Une balade audioguidée est le moyen le plus simple de voir toute la colline du Château, et pas seulement la place de l'église Matthias. Notre [audioguide du château de Buda](#audio) fonctionne sur votre téléphone : 25 arrêts de la porte de Vienne à la vue sur le pont des Chaînes, environ deux heures d'audio, une carte GPS hors ligne et sept langues, pour 9,99 € avec un an d'accès. Vous lancez chaque récit vous-même : pause café, visite de l'église ou arrêt sauté, c'est vous qui décidez.
 
 Le château de Buda se parcourt facilement mais se comprend mal. Les rues sont jolies, mais presque tout ce que vous voyez a été reconstruit après 1945. L'intéressant se cache derrière les façades : les rois couronnés ici, le siècle et demi de domination ottomane, les grottes sous la colline et ceux qui ont laissé leur nom aux places. Les panneaux sont rares et brefs.
 
@@ -25,7 +25,7 @@ Vous téléchargez l'appli TouringBee, ouvrez la visite du château de Buda et r
 | | |
 |---|---|
 | **Départ** | Porte de Vienne (Bécsi kapu tér), au nord de la colline |
-| **Arrivée** | Au-dessus du pont aux Chaînes, près de la station haute du funiculaire |
+| **Arrivée** | Au-dessus du pont des Chaînes, près de la station haute du funiculaire |
 | **Arrêts** | 25 |
 | **Audio** | Environ 2 heures au total |
 | **Marche** | Presque plate une fois en haut, pavée par endroits |
@@ -50,7 +50,7 @@ Les deux heures correspondent à la durée de l'audio, pas à celle de la visite
 
 ---
 
-## L'itinéraire : de la porte de Vienne à la vue sur le pont aux Chaînes
+## L'itinéraire : de la porte de Vienne à la vue sur le pont des Chaînes
 
 La balade parcourt toute la colline, du nord au sud. Nous ne dévoilons pas chaque arrêt — les histoires sont tout l'intérêt du guide —, mais voici la trame.
 
@@ -58,11 +58,11 @@ La balade parcourt toute la colline, du nord au sud. Nous ne dévoilons pas chaq
 
 **2. L'église du couronnement et le bastion.** L'itinéraire rejoint l'église Matthias et la colonne de la Sainte-Trinité, puis le bastion des Pêcheurs et la statue équestre de saint Étienne. Le guide y parle des rois, du corbeau à la bague et de la façon dont un anniversaire du XIXe siècle a donné à Budapest son belvédère le plus photographié.
 
-**3. Au cœur de la colline.** Retour dans les rues : la plaque d'un compositeur célèbre, une tour sans son église, deux statues de hussards à la réputation très différente, l'entrée de l'hôpital creusé dans la roche, une pâtisserie qui a servi des gâteaux pendant près de deux siècles et les grottes où, dit la légende, un prince de sinistre réputation fut retenu prisonnier.
+**3. Au cœur de la colline.** Retour dans les rues : la plaque d'un compositeur célèbre, une tour sans son église, deux statues de hussards à la réputation très différente, l'entrée de l'hôpital creusé dans la roche, une pâtisserie qui a servi des gâteaux pendant près de deux siècles et les grottes où, dit la légende, un prince de sinistre réputation aurait été retenu prisonnier.
 
 **4. Le Palais royal.** L'itinéraire passe au palais, avec sa fontaine, ses cours et ses statues, et l'oiseau de bronze que les Hongrois considèrent comme un symbole national.
 
-**5. La vue finale.** La balade s'achève près du siège de la présidence et du funiculaire, face au pont aux Chaînes et au Danube. Le bon endroit pour décider si vous descendez en funiculaire ou à pied.
+**5. La vue finale.** La balade s'achève près du siège de la présidence et du funiculaire, face au pont des Chaînes et au Danube. Le bon endroit pour décider si vous descendez en funiculaire ou à pied.
 
 Vous pouvez commencer n'importe où et dans l'ordre que vous voulez, mais du nord au sud fonctionne le mieux : vous finissez là où le funiculaire et le bus 16 vous ramènent au fleuve.
 
@@ -109,7 +109,7 @@ Une bonne combinaison : l'audioguide plus un intérieur. L'église Matthias pou
 | 10 h 45 | Terrasses du bastion et statue de saint Étienne |
 | 11 h 15 | Cœur de la colline ; pause café et douceur |
 | 12 h 15 | Cours du Palais royal et terrasse sur le Danube |
-| 13 h | Dernier arrêt au-dessus du pont aux Chaînes ; funiculaire ou escalier |
+| 13 h | Dernier arrêt au-dessus du pont des Chaînes ; funiculaire ou escalier |
 
 En hiver, ou si vous ajoutez un musée, mettez le guide en pause et reprenez après le déjeuner. Vous pouvez réécouter les récits autant de fois que vous voulez pendant l'année d'accès.
 
@@ -132,12 +132,12 @@ Un guide en chair et en os est préférable si vous aimez poser des questions ou
 
 ## Comment utiliser l'appli
 
-1. **Achetez le guide** sur cette page. Vous recevez en quelques minutes un e-mail avec les instructions d'activation.
-2. **Installez l'appli TouringBee** sur iOS ou Android et activez la visite.
+1. **Achetez le guide** sur cette page. Le formulaire de réservation demande une date et affiche un « point de rendez-vous » : aucun guide ne vous y attend, c'est simplement le départ de la balade. L'e-mail d'activation arrive en quelques minutes.
+2. **Installez l'appli TouringBee** depuis l'[App Store](https://apps.apple.com/app/id1415705651) ou [Google Play](https://play.google.com/store/apps/details?id=com.ae.touringbee&hl=fr) et activez le circuit.
 3. **Téléchargez-la en Wi-Fi** avant de partir. Ensuite, carte, GPS et audio fonctionnent sans connexion.
 4. **À la porte de Vienne**, ouvrez la visite et lancez le premier arrêt. La carte vous mène au suivant.
 
-Téléphone chargé, écouteurs dans la poche : vous êtes prêt.
+Chargez votre téléphone, prenez des écouteurs, et c'est parti. Vous ne trouvez pas l'e-mail ? Retrouvez votre commande sur la [page d'activation TouringBee](https://touringbee.com/booking) ou contactez le [support TouringBee](https://touringbee.com/help/).
 
 ---
 
@@ -165,7 +165,7 @@ Téléphone chargé, écouteurs dans la poche : vous êtes prêt.
 Oui. La visite TouringBee est une balade audioguidée sur votre téléphone : 25 arrêts, carte GPS hors ligne et environ deux heures d'audio, en sept langues, pour 9,99 €.
 
 **Où commence et où finit l'audioguide ?**
-Il commence à la porte de Vienne, au nord de la colline du Château, et se termine au-dessus du pont aux Chaînes, près de la station haute du funiculaire.
+Il commence à la porte de Vienne, au nord de la colline du Château, et se termine au-dessus du pont des Chaînes, près de la station haute du funiculaire.
 
 **L'audioguide fonctionne-t-il hors ligne ?**
 Oui. Téléchargez la visite une fois en Wi-Fi ; ensuite, carte, GPS et audio fonctionnent sans données mobiles.

@@ -44,7 +44,7 @@ T = {
  'en': dict(brand_a='Buda Castle', brand_b='Guide', guides='Guides', all_guides='All guides',
    buy='Buy the audio guide — €9.99', buy_short='Buy €9.99', trips_btn='Budapest Card', trips_url=TIQ_CHURCH.format(l='en'),
    listen='Listen to a preview', home='Home', byline='By Eugene, TouringBee · Updated December 2026',
-   toc='On this page', faq='FAQ', sticky_title='Buda Castle audio guide', sticky_sub='· 25 stops · offline · 7 languages',
+   toc='On this page', skip='Skip to content', faq='FAQ', sticky_title='Buda Castle audio guide', sticky_sub='· 25 stops · offline · 7 languages',
    card_h='Walking Buda Castle on your own?',
    card_p='Our self-guided audio walk starts at the Vienna Gate and ends above the Chain Bridge: 25 stops past Matthias Church, Fisherman\'s Bastion and the Royal Palace, with GPS and about two hours of stories you start yourself. Map, GPS and audio work offline once downloaded. Entry tickets are not included.',
    card_meta='€9.99 · 25 stops · ~2 h of audio · EN, ES, FR, DE, IT, PL, RU',
@@ -54,14 +54,14 @@ T = {
    aff_line='Some links on this page are affiliate links: if you book through them we may earn a commission at no extra cost to you. Our own audio guide is sold directly.',
    guides_title='Buda Castle guides', guides_h1='All Buda Castle guides', guides_desc='Every guide on this site: tickets, timing, getting up the hill, what to see and how to walk Buda Castle on your own.',
    nf_title='Page not found', nf_p='This page does not exist. Start from the complete guide:',
-   pc_rating='★ 4.6 App Store', pc_users='TouringBee app · iOS & Android', pc_title='Buda Castle Self-Guided Audio Tour', pc_badge='Instant access',
+   pc_rating='★ 4.6 · TouringBee app rating', pc_users='TouringBee app · iOS & Android', pc_title='Buda Castle Self-Guided Audio Tour', pc_badge='Instant access',
    pc_price='€9.99', pc_access='· 1 year access, no subscription',
-   pc_f=['100% offline — no Wi-Fi or data needed', 'Offline GPS map — you start each story yourself at the spot',
+   pc_f=['Works offline once downloaded on Wi-Fi', 'Offline GPS map — you start each story yourself at the spot',
          '25 stops, from the Vienna Gate to the Chain Bridge view', '7 languages: EN, ES, FR, DE, IT, PL, RU', 'Works on iOS & Android',
          'About 2 hours of audio — the visit itself takes longer'],
    pc_buy='Buy the Audio Guide', pc_demo='Listen to Demo', pc_alt='Matthias Church and Fisherman\'s Bastion on Castle Hill, Budapest',
    chips=['GPS map', '100% offline', '7 languages', '25 stops · ~2 h audio', 'iOS & Android'],
-   h_rating='★ 4.6 App Store · self-guided audio walk', h_sub='What is free, what to pay for, when to come and how to get up the hill — plus a self-paced audio walk through the whole Castle District.',
+   h_rating='★ 4.6 TouringBee app rating · self-guided audio walk', h_sub='What is free, what to pay for, when to come and how to get up the hill — plus a self-paced audio walk through the whole Castle District.',
    h_inside="See What's Inside", h_buy='Buy the Audio Guide — €9.99', ad='partner', h_preview='Listen to Preview',
    pv_h='Hear the guide before you go', pv_p='About a minute from the start of the walk — the same voice that takes you from the Vienna Gate to the Chain Bridge.',
    in_h='What Is This Tour?', in_p='A self-guided audio tour you play on your phone as you walk. An offline GPS map shows where you are, and you start each story yourself when you reach the spot — so you keep your eyes on the castle, not on a screen. Buy once, use offline, keep it for a year.',
@@ -305,11 +305,11 @@ def product_card(lang):
 # ---------------------------------------------------------------- chrome
 CSS = open(os.path.join(ROOT, 'site.css'), encoding='utf-8').read()
 
-def header(lang, slug, menu):
+def header(lang, slug, menu, paths=None):
     t = T[lang]; root = path_for(lang, '')
     items = '\n'.join(f'<a href="{path_for(lang, s)}">{html.escape(lbl)}</a>' for s, lbl in menu if s)
-    nav = ''.join('<a%s href="%s" hreflang="%s">%s</a>' % (' class="on"' if l == lang else '', path_for(l, slug), l, l.upper()) for l in LANGS)
-    return f'''<header class="top"><div class="wrap topbar">
+    nav = ''.join('<a%s href="%s" hreflang="%s">%s</a>' % (' class="on"' if l == lang else '', (paths[l] if paths else path_for(l, slug)), l, l.upper()) for l in LANGS)
+    return f'''<a class="skip" href="#main">{t["skip"]}</a><header class="top"><div class="wrap topbar">
 <a class="brand" href="{root}"><img src="/img/logo.svg" width="30" height="30" alt="Buda Castle Guide logo">{t["brand_a"]}<span>{t["brand_b"]}</span></a>
 <div class="navr"><details class="menu"><summary>{t["guides"]} ▾</summary><div class="dropdown">
 {items}
@@ -325,8 +325,8 @@ def footer(lang):
     ad = '/affiliate-disclosure' if lang == 'en' else f'/{lang}/affiliate-disclosure'
     return f'''<footer><div class="wrap"><div class="fcols">
 <div><div class="fbrand">{t["brand_a"]}<span>{t["brand_b"]}</span></div><p class="small">{t["project"]}</p></div>
-<div><h3>{t["explore"]}</h3><a href="{root}{SELF_SLUG}/">{t["app"]}</a><a href="{root}guides/">{t["all_guides"]}</a><a href="https://touringbee.com/shop-tbee/" target="_blank" rel="noopener">{t["all_tours"]}</a></div>
-<div><h3>{t["legal"]}</h3><a href="{pp}">{t["privacy"]}</a><a href="https://touringbee.com/terms-and-conditions-of-use/" target="_blank" rel="noopener">{t["terms"]}</a><a href="{ad}">{t["disclosure"]}</a><a href="#" onclick="if(window.zaraz&&zaraz.showConsentModal){{zaraz.showConsentModal();}}return false;">{t["cookies"]}</a></div>
+<div><h3>{t["explore"]}</h3><a href="{root}{SELF_SLUG}/">{t["app"]}</a><a href="{root}guides/">{t["all_guides"]}</a><a href="{SHOP.get(lang, SHOP["en"])}" target="_blank" rel="noopener">{t["all_tours"]}</a></div>
+<div><h3>{t["legal"]}</h3><a href="{pp}">{t["privacy"]}</a><a href="https://touringbee.com/terms-and-conditions-of-use/" target="_blank" rel="noopener">{t["terms"]}{"" if lang == "en" else " (EN)"}</a><a href="{ad}">{t["disclosure"]}</a><a href="#" onclick="if(window.zaraz&&zaraz.showConsentModal){{zaraz.showConsentModal();}}return false;">{t["cookies"]}</a></div>
 <div><h3>{t["contact"]}</h3><a href="mailto:info@touringbee.com">info@touringbee.com</a><a href="https://www.instagram.com/touringbeeapp" target="_blank" rel="noopener">Instagram</a></div>
 <div><h3>{t["languages"]}</h3>{langs}</div>
 </div>
@@ -344,7 +344,7 @@ e.preventDefault();a.dataset.tbq='1';q=a;load();setTimeout(function(){if(q===a){
 def sticky(lang):
     t = T[lang]
     return f'''<div class="stickybuy" id="stickybuy"><div class="p">{t["sticky_title"]} <small>{t["sticky_sub"]}</small></div>{bokun(lang, "btn bokunButton", t["buy_short"])}</div>
-<script>(function(){{var b=document.getElementById('stickybuy');function s(){{b.classList.toggle('show',window.scrollY>700)}}window.addEventListener('scroll',s,{{passive:true}});s();}})();</script>'''
+<script>(function(){{var b=document.getElementById('stickybuy');var f=document.querySelector('footer'),fv=false;if(f&&'IntersectionObserver' in window){{new IntersectionObserver(function(e){{fv=e[0].isIntersecting;s();}}).observe(f);}}function s(){{b.classList.toggle('show',window.scrollY>700&&!fv)}}window.addEventListener('scroll',s,{{passive:true}});s();}})();</script>'''
 
 def head(lang, slug, title, desc, jsonld, langs_avail, og_type='article', noindex=False):
     url = BASE + path_for(lang, slug)
@@ -355,6 +355,7 @@ def head(lang, slug, title, desc, jsonld, langs_avail, og_type='article', noinde
 <html lang="{lang}">
 <head>
 <meta charset="utf-8">
+<script>window.zaraz&&zaraz.set&&zaraz.set('__zarazConsentLanguage','{lang}');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
@@ -417,7 +418,7 @@ def landing(lang, bodyhtml, toc):
     parts[1] = tiles(parts[1])
     tocs = ''.join(f'<li><a href="#{i}">{html.escape(x)}</a></li>' for i, x in toc)
     see = root + SEE_SLUG + '/'
-    disc = ''.join(f'<a class="stop" href="{see}"><img width="800" height="533" loading="lazy" decoding="async" src="/img/{img}" alt="{html.escape(h)}"><div class="s-body"><h3>{h}</h3><p>{p}</p></div></a>' for img, h, p in t['d'])
+    disc = ''.join(f'<a class="stop" href="{see}#{SEE_ANCHOR[lang].get(n, "")}"><img width="800" height="533" loading="lazy" decoding="async" src="/img/{img}" alt=""><div class="s-body"><h3>{h}</h3><p>{p}</p></div></a>' for (img, h, p), n in zip(t['d'], ('1', '4', '6', '8', '11', '12')))
     steps = ''.join(f'<div class="step"><h3>{a}</h3><p>{b}</p></div>' for a, b in t['how'])
     def pcard(i):
         lab, h, meta, u, img, btn = t['pa'][i]
@@ -469,6 +470,19 @@ def landing(lang, bodyhtml, toc):
 """
 
 H1_CACHE = {}
+SHOP = {'en': 'https://touringbee.com/shop-tbee/', 'ru': 'https://touringbee.com/ru/shop-tbee-ru/', 'es': 'https://touringbee.com/es/shop-tbee-es/',
+        'fr': 'https://touringbee.com/fr/shop-tbee-fr/', 'de': 'https://touringbee.com/de/shop-tbee-de/', 'pl': 'https://touringbee.com/pl/shop-tbee-pl/'}
+def _see_anchors(lang):
+    out = {}
+    fn = os.path.join(ROOT, 'content', lang, '05-things-to-see.md')
+    for line in open(fn, encoding='utf-8'):
+        m = re.match(r'## (\d+)\. ', line)
+        if m: out[m.group(1)] = slugify(line[3:].strip())
+    return out
+class _SA(dict):
+    def __missing__(self, k):
+        v = self[k] = _see_anchors(k); return v
+SEE_ANCHOR = _SA()
 
 def write(rel, s):
     p = os.path.join(PUB, rel.lstrip('/'))
@@ -485,7 +499,7 @@ def build_lang(lang, arts, menu):
         crumbs = [(t['home'], path_for(lang, ''))] + ([] if is_pillar else [(h1, path_for(lang, slug))])
         ld = jsonld(lang, slug, meta['seo_title'], meta['meta'], h1, faq, crumbs, is_pillar)
         out = head(lang, slug, meta['seo_title'], meta['meta'], ld, langs_avail, og_type='website' if is_pillar else 'article')
-        out += header(lang, slug, menu) + '\n<main>\n'
+        out += header(lang, slug, menu) + '\n<main id="main">\n'
         tocs = ''.join(f'<li><a href="#{i}">{html.escape(x)}</a></li>' for i, x in toc)
         if is_pillar:
             out += landing(lang, bodyhtml, toc)
@@ -522,7 +536,7 @@ def build_lang(lang, arts, menu):
     items = ''.join(f'<li><a href="{path_for(lang, s)}">{html.escape(l)}</a></li>' for s, l in menu)
     ld = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage", "name": t['guides_h1'], "url": BASE + path_for(lang, 'guides'), "inLanguage": lang}, ensure_ascii=False)
     out = head(lang, 'guides', t['guides_title'] + ' | TouringBee', t['guides_desc'], ld, LANGS, 'website')
-    out += header(lang, 'guides', menu) + f'''<main><div class="arthero"><div class="wrap"><h1>{t["guides_h1"]}</h1><p>{t["guides_desc"]}</p></div></div>
+    out += header(lang, 'guides', menu) + f'''<main id="main"><div class="arthero"><div class="wrap"><h1>{t["guides_h1"]}</h1><p>{t["guides_desc"]}</p></div></div>
 <div class="wrap prose"><ul class="related">{items}</ul>{product_block(lang)}</div></main>{footer(lang)}{BOKUN_JS}</body></html>'''
     write(path_for(lang, 'guides'), out)
 
@@ -535,10 +549,11 @@ def legal_pages():
         for key in ('privacy', 'disclosure'):
             page = L[key]; fn = 'privacy-policy.html' if key == 'privacy' else 'affiliate-disclosure.html'
             url = BASE + f'{pre}/{fn[:-5]}'
-            out = f'''<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+            lp = {l: ('' if l == 'en' else '/' + l) + '/' + fn[:-5] for l in LANGS}
+            out = f'''<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><script>window.zaraz&&zaraz.set&&zaraz.set('__zarazConsentLanguage','{lang}');</script><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(page["title"])} | {SITE_NAME}</title><meta name="description" content="{html.escape(page["title"])}"><link rel="canonical" href="{url}">
 <link rel="icon" href="/favicon.ico" sizes="any"><style>{CSS}</style></head><body>
-{header(lang, "", MENU[lang])}<main><div class="arthero"><div class="wrap"><h1>{html.escape(page["title"])}</h1></div></div><div class="wrap prose">{page["html"]}</div></main>{footer(lang)}</body></html>'''
+{header(lang, "", MENU[lang], lp)}<main id="main"><div class="arthero"><div class="wrap"><h1>{html.escape(page["title"])}</h1></div></div><div class="wrap prose">{page["html"]}</div></main>{footer(lang)}</body></html>'''
             write(f'{pre}/{fn}', out)
 
 MENU = {}
@@ -583,7 +598,7 @@ def main():
     t = T['en']
     for l in LANGS:
         tl = T[l]; root = path_for(l, '')
-        write(('/404.html' if l == 'en' else f'/{l}/404.html'), f'''<!DOCTYPE html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{tl["nf_title"]}</title><meta name="robots" content="noindex"><style>{CSS}</style></head><body>{header(l, "", MENU[l])}<main><div class="wrap prose"><h1>{tl["nf_title"]}</h1><p>{tl["nf_p"]} <a href="{root}">{SITE_NAME}</a></p></div></main>{footer(l)}</body></html>''')
+        write(('/404.html' if l == 'en' else f'/{l}/404.html'), f'''<!DOCTYPE html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{tl["nf_title"]}</title><meta name="robots" content="noindex"><style>{CSS}</style></head><body>{header(l, "", MENU[l])}<main id="main"><div class="wrap prose"><h1>{tl["nf_title"]}</h1><p>{tl["nf_p"]} <a href="{root}">{SITE_NAME}</a></p></div></main>{footer(l)}</body></html>''')
     # sitemap
     urls = []
     for lang, arts in arts_by_lang.items():

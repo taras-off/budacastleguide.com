@@ -72,7 +72,7 @@ Things to check before booking:
 - **Group size and language.** Small groups are noticeably better on the crowded bastion.
 - **Meeting point.** Most start at the Holy Trinity Column in front of Matthias Church.
 
-A live guide also makes sense for one specific part of the hill. Underground, for example, you need one anyway: GetYourGuide lists [guided cave tours under Castle Hill](https://www.getyourguide.com/buda-castle-caves-l158583/?partner_id=0M4BUCG&utm_medium=travel_agent) with reviews.
+A live guide also makes sense for one specific part of the hill. Underground, for example, you need one anyway: GetYourGuide lists [guided cave tours under Castle Hill](https://www.getyourguide.com/buda-castle-caves-l158583/?partner_id=0M4BUCG&utm_medium=travel_agent) with reviews (partner link: we may earn a commission).
 
 ---
 

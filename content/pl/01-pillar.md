@@ -162,9 +162,7 @@ Nocleg na Wzgórzu Zamkowym to spokojne wieczory i puste uliczki rano, ale też 
 - Bilet do kościoła Macieja kup online: działa w dowolny dzień roku kalendarzowego, więc wejdziesz w najspokojniejszej chwili.
 - Wróć po zmroku. Tarasy są darmowe, oświetlone i znacznie pustsze, a nocny Parlament to obraz, który zostaje w pamięci.
 - Patrz na mury. Wiele domów odsłania pas nieotynkowanego średniowiecznego kamienia albo gotycką niszę do siedzenia w bramie.
-- Kolejką zjeżdżaj, nie wjeżdżaj. Na górę kolejka jest dłuższa, a wysiadasz na najbardziej zatłoczonym końcu.
 - Przekąski: gdy tam byliśmy, strudel w budkach przy baszcie kosztował mniej więcej dwa razy tyle, co w Budavári Rétesvár, małej strudelarni dwie uliczki dalej.
-- Albo w ogóle odpuść kolejkę: wjedź autobusem i zejdź uliczkami Víziváros nad rzekę.
 
 ---
 

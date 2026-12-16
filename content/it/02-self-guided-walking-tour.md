@@ -132,12 +132,12 @@ Una guida in carne e ossa è la scelta migliore se ami fare domande o vuoi che q
 
 ## Come usare l'app
 
-1. **Acquista la guida** da questa pagina. In pochi minuti ricevi un'email con le istruzioni di attivazione.
-2. **Installa l'app TouringBee** su iOS o Android e attiva il tour.
+1. **Acquista la guida** da questa pagina. Il modulo di prenotazione chiede una data e mostra un «punto d'incontro»: lì non ti aspetta nessuna guida, è semplicemente il punto di partenza del percorso. L'email di attivazione arriva in pochi minuti.
+2. **Installa l'app TouringBee** da [App Store](https://apps.apple.com/app/id1415705651) o [Google Play](https://play.google.com/store/apps/details?id=com.ae.touringbee&hl=it) e attiva il tour.
 3. **Scaricalo con il Wi-Fi** prima di uscire. Dopo, mappa, GPS e audio funzionano senza connessione.
 4. **Alla Porta di Vienna** apri il tour e premi play alla prima tappa. La mappa ti porta alla successiva.
 
-Telefono carico, auricolari in tasca e sei pronto.
+Carica il telefono, porta gli auricolari e sei pronto. Non trovi l'email? Cerca l'ordine nella [pagina di attivazione TouringBee](https://touringbee.com/booking) o scrivi al [supporto TouringBee](https://touringbee.com/help/).
 
 ---
 

@@ -16,7 +16,7 @@ Ce guide s'adresse à ceux qui veulent vraiment voir la colline du Château, pas
 
 La colline fait un kilomètre et demi de long et à peine quelques centaines de mètres de large. Résultat : tout le monde se retrouve sur les mêmes terrasses, à la même heure. La plupart des visiteurs font une petite boucle entre l'église, le bastion et le palais, et ne voient jamais les rues calmes du nord. Savoir dans quel sens marcher, et à quel moment, change toute la visite.
 
-Le plus simple, c'est de la parcourir avec les histoires dans les oreilles. Notre [audioguide du château de Buda](#audio) part de la porte de Vienne, au nord tranquille, et se termine au-dessus du pont aux Chaînes : 25 arrêts, une carte GPS hors ligne et environ deux heures d'audio à écouter à votre rythme. Vous voyez toute la colline, pas seulement son centre bondé.
+Le plus simple, c'est de la parcourir avec les histoires dans les oreilles. Notre [audioguide du château de Buda](#audio) part de la porte de Vienne, au nord tranquille, et se termine au-dessus du pont des Chaînes : 25 arrêts, une carte GPS hors ligne et environ deux heures d'audio à écouter à votre rythme. Vous voyez toute la colline, pas seulement son centre bondé.
 
 ---
 
@@ -45,7 +45,7 @@ La colline a été reconstruite plus d'une fois. Les Ottomans ont tenu Buda prè
 
 Ce qui fait venir les visiteurs :
 
-- **La vue.** Le Danube, le pont aux Chaînes et le Parlement en face, depuis les terrasses du bastion et la terrasse du palais côté fleuve. Les deux sont gratuites.
+- **La vue.** Le Danube, le pont des Chaînes et le Parlement en face, depuis les terrasses du bastion et la terrasse du palais côté fleuve. Les deux sont gratuites.
 - **L'église Matthias.** Sobre de loin, saisissante à l'intérieur : chaque mur, chaque pilier peint de motifs rouges, verts et or.
 - **Le bastion des Pêcheurs.** Un belvédère blanc néo-roman à sept tours, bâti vers 1900 sur les anciens remparts pour encadrer l'église et la vue.
 - **Le Palais royal.** Il abrite la Galerie nationale hongroise et le Musée d'histoire de Budapest, avec de grandes cours en accès libre.
@@ -70,7 +70,7 @@ Voici les lieux qui attirent la plupart des visiteurs, du nord au sud — l'ordr
 | **Palais Sándor** | Siège de la présidence | Gratuit de l'extérieur |
 | **Palais royal** | Galerie nationale et Musée d'histoire de Budapest | Billets séparés |
 | **Fontaine Matthias** | Scène de chasse en bronze dans la cour du palais | Gratuit |
-| **Funiculaire** | Ouvert en 1870, reconstruit en 1986 ; descend au pont aux Chaînes | 4 500 Ft l'aller |
+| **Funiculaire** | Ouvert en 1870, reconstruit en 1986 ; descend au pont des Chaînes | 4 500 Ft l'aller |
 
 Tout cela se voit de l'extérieur sans billet. Si vous ne payez qu'une chose, prenez l'intérieur de l'église Matthias : rien d'autre sur la colline n'y ressemble.
 
@@ -139,9 +139,9 @@ Une visite guidée raconte ces histoires et convient à ceux qui aiment le group
 
 ## Comment aller au château de Buda
 
-La colline domine directement le pont aux Chaînes côté Buda. Elle est proche de tout, mais raide. Vos options :
+La colline domine directement le pont des Chaînes côté Buda. Elle est proche de tout, mais raide. Vos options :
 
-- **Le bus 16** part de Deák Ferenc tér, au centre de Pest, traverse le pont aux Chaînes et monte dans le quartier, avec des arrêts à Dísz tér, Szentháromság tér et Bécsi kapu tér.
+- **Le bus 16** part de Deák Ferenc tér, au centre de Pest, traverse le pont des Chaînes et monte dans le quartier, avec des arrêts à Dísz tér, Szentháromság tér et Bécsi kapu tér.
 - **Le 16A ou le 116** depuis Széll Kálmán tér (métro M2) montent à la porte de Vienne puis redescendent vers Dísz tér : le meilleur départ si vous marchez du nord au sud.
 - **Le funiculaire** relie Clark Ádám tér au palais, de 8 h à 22 h. Le trajet est court et agréable, mais il n'est pas inclus dans le ticket de transport public.
 - **À pied**, l'escalier Királylépcső près du funiculaire ou le chemin depuis le Várkert Bazár vous font monter en 15 à 20 minutes.
@@ -152,7 +152,7 @@ Le quartier est presque entièrement fermé aux voitures des visiteurs : laisse
 
 ## Où dormir
 
-Dormir sur la colline du Château, c'est profiter de soirées calmes et de rues vides le matin, au prix d'une montée à chaque retour. Víziváros, le quartier entre le château et le Danube, est un bon compromis : proche du bus 16, du funiculaire et des trams 19 et 41, à deux pas du pont aux Chaînes. Si vous comptez passer plus de soirées à Pest, logez là-bas et montez au château tôt le matin.
+Dormir sur la colline du Château, c'est profiter de soirées calmes et de rues vides le matin, au prix d'une montée à chaque retour. Víziváros, le quartier entre le château et le Danube, est un bon compromis : proche du bus 16, du funiculaire et des trams 19 et 41, à deux pas du pont des Chaînes. Si vous comptez passer plus de soirées à Pest, logez là-bas et montez au château tôt le matin.
 
 ---
 
@@ -162,9 +162,7 @@ Dormir sur la colline du Château, c'est profiter de soirées calmes et de rues 
 - Achetez le billet de l'église Matthias en ligne : il vaut n'importe quel jour de l'année civile, vous entrez au moment le plus calme.
 - Revenez à la nuit tombée. Les terrasses sont gratuites, éclairées et bien plus vides, et le Parlement illuminé est l'image qu'on garde.
 - Regardez les murs. Beaucoup de maisons laissent voir une bande de pierre médiévale non enduite ou une niche gothique dans le porche.
-- Prenez le funiculaire pour descendre, pas pour monter. À la montée, la file est plus longue et vous arrivez au bout le plus fréquenté.
 - Côté grignotage : lors de notre passage, le strudel des kiosques du bastion coûtait environ deux fois plus cher qu'à Budavári Rétesvár, une petite boutique de strudel à deux rues de là.
-- Ou oubliez le funiculaire : montez en bus et redescendez par les ruelles de Víziváros jusqu'au fleuve.
 
 ---
 
@@ -193,7 +191,7 @@ Pas tout à fait. « Château de Buda » désigne à la fois le Palais royal, 
 Le bus 16 depuis Deák Ferenc tér ou le 16A/116 depuis Széll Kálmán tér : ce sont les plus rapides et un ticket ordinaire suffit. Le funiculaire est l'option panoramique ; à pied, comptez 15 à 20 minutes.
 
 **Existe-t-il un audioguide pour le château de Buda ?**
-Oui. La visite TouringBee est une balade audioguidée sur votre téléphone : 25 arrêts de la porte de Vienne à la vue sur le pont aux Chaînes, environ deux heures d'audio, carte GPS hors ligne, sept langues, 9,99 €. Elle couvre l'extérieur du quartier ; les billets d'entrée ne sont pas inclus.
+Oui. La visite TouringBee est une balade audioguidée sur votre téléphone : 25 arrêts de la porte de Vienne à la vue sur le pont des Chaînes, environ deux heures d'audio, carte GPS hors ligne, sept langues, 9,99 €. Elle couvre l'extérieur du quartier ; les billets d'entrée ne sont pas inclus.
 
 **Peut-on visiter le château de Buda le soir ?**
 Oui. Le quartier est ouvert jour et nuit, et les tourelles hautes du bastion sont gratuites le soir. L'église Matthias et les musées sont fermés la nuit.

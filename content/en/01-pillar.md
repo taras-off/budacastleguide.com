@@ -162,9 +162,7 @@ Sleeping on Castle Hill means quiet evenings and empty streets in the morning, a
 - Buy the Matthias Church ticket online: it is valid on any day of the calendar year, so you can walk in at the quietest moment.
 - Come back after dark. The terraces are free, lit and much emptier, and the view of the Parliament at night is the one people remember.
 - Look at the walls. Many houses show a strip of unplastered medieval stone or a Gothic seat niche in the gateway.
-- Ride the funicular down, not up. Going up, the queue is longer and you arrive at the busiest end of the hill.
 - Snacks: when we visited, the strudel at the kiosks by the bastion cost about twice as much as at Budavári Rétesvár, a small strudel shop a couple of streets away.
-- Or skip the funicular altogether: take the bus up and wander down through the streets of Víziváros to the river.
 
 ---
 

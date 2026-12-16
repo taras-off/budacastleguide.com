@@ -132,12 +132,12 @@ Un guía en persona es mejor opción si te encanta preguntar o quieres que algui
 
 ## Cómo usar la app
 
-1. **Compra la guía** en esta página. En pocos minutos recibes un email con las instrucciones de activación.
-2. **Instala la app de TouringBee** en iOS o Android y activa el tour.
+1. **Compra la guía** en esta página. El formulario de reserva te pide una fecha y muestra un «punto de encuentro»: allí no te espera ningún guía, es simplemente donde empieza el paseo. El correo de activación llega en pocos minutos.
+2. **Instala la app TouringBee** desde [App Store](https://apps.apple.com/app/id1415705651) o [Google Play](https://play.google.com/store/apps/details?id=com.ae.touringbee&hl=es) y activa el tour.
 3. **Descárgalo con wifi** antes de salir. Después, mapa, GPS y audio funcionan sin conexión.
 4. **En la Puerta de Viena**, abre el tour y pulsa play en la primera parada. El mapa te lleva a la siguiente.
 
-Batería cargada, auriculares en el bolsillo y listo.
+Carga el móvil, lleva auriculares y listo. ¿No encuentras el correo? Busca tu pedido en la [página de activación de TouringBee](https://touringbee.com/booking) o escribe al [soporte de TouringBee](https://touringbee.com/help/).
 
 ---
 

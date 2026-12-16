@@ -80,7 +80,7 @@ Presque tout le bastion — arcades, escaliers, terrasses basses — est gratuit
 
 ### 4. Le funiculaire
 
-Le Budavári Sikló relie Clark Ádám tér, au bout du pont aux Chaînes côté Buda, au Palais royal. Ouvert en 1870, il a été reconstruit en 1986. Il circule tous les jours de 8 h à 22 h, vente jusqu'à 21 h 50, et s'arrête certains lundis pour maintenance ; les fermetures des fêtes figurent plus bas.
+Le Budavári Sikló relie Clark Ádám tér, au bout du pont des Chaînes côté Buda, au Palais royal. Ouvert en 1870, il a été reconstruit en 1986. Il circule tous les jours de 8 h à 22 h, vente jusqu'à 21 h 50, et s'arrête certains lundis pour maintenance ; les fermetures des fêtes figurent plus bas.
 
 | Billet | Adulte | Enfant 3–14 ans |
 |---|---|---|
@@ -182,7 +182,7 @@ Beaucoup. La partie gratuite du château de Buda, c'est presque tout le château
 - Tout le quartier, ses rues et ses places, de jour comme de nuit.
 - Les arcades et terrasses basses du bastion, et les tourelles hautes en dehors des heures payantes.
 - Les cours du Palais royal, la fontaine Matthias et la terrasse sur le Danube.
-- La vue sur le pont aux Chaînes depuis la terrasse près du palais Sándor et du funiculaire.
+- La vue sur le pont des Chaînes depuis la terrasse près du palais Sándor et du funiculaire.
 - L'extérieur de l'église Matthias, la colonne de la Sainte-Trinité et la tour Marie-Madeleine.
 
 C'est aussi le terrain que couvre notre audioguide : les histoires de ce que vous voyez dehors, là où il n'y a ni billet ni panneau.

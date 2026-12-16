@@ -10,7 +10,7 @@ verified: "Horaires et prix vérifiés en décembre 2026"
 
 # Comment visiter le château de Buda : un plan pour une demi-journée sur la colline
 
-**En bref :** Montez en bus 16A ou 116 depuis Széll Kálmán tér jusqu'à la porte de Vienne, parcourez la colline du nord au sud, entrez tôt dans l'église Matthias, passez par les terrasses du bastion des Pêcheurs, rejoignez le Palais royal et descendez en funiculaire jusqu'au pont aux Chaînes. Comptez trois à quatre heures. Notre [audioguide du château de Buda](#audio) suit le même sens, de la porte de Vienne à la vue sur le pont aux Chaînes, avec 25 arrêts et environ deux heures de récits : vous savez toujours ce que vous regardez.
+**En bref :** Montez en bus 16A ou 116 depuis Széll Kálmán tér jusqu'à la porte de Vienne, parcourez la colline du nord au sud, entrez tôt dans l'église Matthias, passez par les terrasses du bastion des Pêcheurs, rejoignez le Palais royal et descendez en funiculaire jusqu'au pont des Chaînes. Comptez trois à quatre heures. Notre [audioguide du château de Buda](#audio) suit le même sens, de la porte de Vienne à la vue sur le pont des Chaînes, avec 25 arrêts et environ deux heures de récits : vous savez toujours ce que vous regardez.
 
 Depuis la station haute du funiculaire, beaucoup filent droit au bastion, font la photo dans la foule et repartent. En partant de la porte de Vienne, vous traversez d'abord les rues calmes du nord et arrivez au bastion avec la moitié de la colline déjà parcourue.
 
@@ -40,7 +40,7 @@ Commencer par le nord a trois avantages :
 
 1. **Vous voyez la partie calme quand vous êtes frais.** Les rues autour de la porte de Vienne et Táncsics Mihály utca comptent parmi les plus agréables de la colline, et beaucoup n'y vont jamais.
 2. **Vous rejoignez l'église Matthias par les rues latérales**, pas à travers la foule du bastion.
-3. **Vous finissez à côté de la descente.** Le funiculaire, l'escalier vers le pont aux Chaînes et le bus 16 sont tous au sud.
+3. **Vous finissez à côté de la descente.** Le funiculaire, l'escalier vers le pont des Chaînes et le bus 16 sont tous au sud.
 
 Dans l'autre sens, vous parcourez toute la colline puis devez revenir jusqu'au début pour prendre le bus.
 
@@ -107,9 +107,9 @@ Pour l'éviter : achetez le billet de l'église en ligne (il donne une entrée 
 
 ## Combiner le château avec le reste de Budapest
 
-Le château se trouve au bout du pont aux Chaînes côté Buda ; il se combine naturellement avec :
+Le château se trouve au bout du pont des Chaînes côté Buda ; il se combine naturellement avec :
 
-- **Le pont aux Chaînes et les quais de Pest** : descendez du palais et traversez jusqu'à Széchenyi István tér.
+- **Le pont des Chaînes et les quais de Pest** : descendez du palais et traversez jusqu'à Széchenyi István tér.
 - **Le mont Gellért et la Citadelle** : une autre montée, 1,5 km plus au sud, pour une vue plus large.
 - **Le Parlement** : de l'autre côté du fleuve ; trams 19 ou 41 au pied du château, tram 2 côté Pest.
 - **Une croisière sur le Danube le soir**, après une journée sur la colline.
@@ -189,6 +189,6 @@ Pas pour le quartier. En haute saison, réservez un créneau pour la tour de l'�
 
 ## Faites-la avec les histoires
 
-Notre audioguide va de la porte de Vienne à la vue sur le pont aux Chaînes, dans son propre ordre : 25 arrêts, environ deux heures d'audio, carte hors ligne et sept langues.
+Notre audioguide va de la porte de Vienne à la vue sur le pont des Chaînes, dans son propre ordre : 25 arrêts, environ deux heures d'audio, carte hors ligne et sept langues.
 
 [Acheter l'audioguide du château de Buda — 9,99 €](#audio)

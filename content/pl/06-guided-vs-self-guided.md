@@ -72,7 +72,7 @@ Co sprawdzić przed rezerwacją:
 - **Wielkość grupy i język.** Na zatłoczonej baszcie mała grupa robi wyraźną różnicę.
 - **Miejsce zbiórki.** Większość zaczyna się przy kolumnie Trójcy Świętej przed kościołem Macieja.
 
-Przewodnik ma też sens dla jednej konkretnej części wzgórza. Pod ziemię i tak potrzebujesz kogoś, kto cię poprowadzi: GetYourGuide ma [wycieczki z przewodnikiem po jaskiniach pod Wzgórzem Zamkowym](https://www.getyourguide.com/buda-castle-caves-l158583/?partner_id=0M4BUCG&utm_medium=travel_agent), z opiniami.
+Przewodnik ma też sens dla jednej konkretnej części wzgórza. Pod ziemię i tak potrzebujesz kogoś, kto cię poprowadzi: GetYourGuide ma [wycieczki z przewodnikiem po jaskiniach pod Wzgórzem Zamkowym](https://www.getyourguide.com/buda-castle-caves-l158583/?partner_id=0M4BUCG&utm_medium=travel_agent), z opiniami (link partnerski: możemy otrzymać prowizję).
 
 ---
 

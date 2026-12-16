@@ -132,12 +132,12 @@ Przewodnik na żywo to lepszy wybór, jeśli lubisz zadawać pytania albo chcesz
 
 ## Jak korzystać z aplikacji
 
-1. **Kup przewodnik** na tej stronie. W ciągu kilku minut dostaniesz e-mail z instrukcją aktywacji.
-2. **Zainstaluj aplikację TouringBee** na iOS lub Androidzie i aktywuj wycieczkę.
+1. **Kup przewodnik** na tej stronie. Formularz rezerwacji poprosi o datę i pokaże „miejsce spotkania”: nie czeka tam żaden przewodnik, to po prostu początek trasy. E-mail z aktywacją przychodzi w ciągu kilku minut.
+2. **Zainstaluj aplikację TouringBee** z [App Store](https://apps.apple.com/app/id1415705651) lub [Google Play](https://play.google.com/store/apps/details?id=com.ae.touringbee&hl=pl) i aktywuj trasę.
 3. **Pobierz ją przez Wi-Fi** przed wyjściem. Potem mapa, GPS i nagrania działają bez połączenia.
 4. **Przy Bramie Wiedeńskiej** otwórz wycieczkę i włącz pierwszy punkt. Mapa poprowadzi cię do następnego.
 
-Naładowany telefon, słuchawki w kieszeni i gotowe.
+Naładuj telefon, weź słuchawki i gotowe. Nie możesz znaleźć e-maila? Znajdź zamówienie na [stronie aktywacji TouringBee](https://touringbee.com/booking) albo napisz do [pomocy TouringBee](https://touringbee.com/help/).
 
 ---
 

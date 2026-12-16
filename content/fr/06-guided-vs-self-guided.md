@@ -10,7 +10,7 @@ verified: "Vérifié en décembre 2026"
 
 # Château de Buda : visite guidée ou en autonomie, que choisir ?
 
-**En bref :** Choisissez une visite guidée si vous voulez poser des questions, aimez marcher en groupe ou souhaitez qu'un guide vous fasse entrer dans l'église Matthias. Choisissez un audioguide si vous voulez fixer vous-même l'heure et le rythme, voir toute la colline et pas seulement son centre bondé, et dépenser moins. Notre [audioguide du château de Buda](#audio) couvre 25 arrêts de la porte de Vienne à la vue sur le pont aux Chaînes, avec environ deux heures d'audio, pour 9,99 €. Avec un simple plan, c'est gratuit, mais vous passez à côté de la plupart des histoires.
+**En bref :** Choisissez une visite guidée si vous voulez poser des questions, aimez marcher en groupe ou souhaitez qu'un guide vous fasse entrer dans l'église Matthias. Choisissez un audioguide si vous voulez fixer vous-même l'heure et le rythme, voir toute la colline et pas seulement son centre bondé, et dépenser moins. Notre [audioguide du château de Buda](#audio) couvre 25 arrêts de la porte de Vienne à la vue sur le pont des Chaînes, avec environ deux heures d'audio, pour 9,99 €. Avec un simple plan, c'est gratuit, mais vous passez à côté de la plupart des histoires.
 
 Il n'y a pas de mauvaise façon de voir le château de Buda. Le quartier est gratuit, ouvert jour et nuit, et assez petit pour être parcouru en une matinée. La question, c'est ce que vous voulez comprendre de ce que vous voyez, et si vous préférez le groupe ou votre propre rythme.
 
@@ -72,7 +72,7 @@ Un bon guide fait vivre la colline et s'adapte aux centres d'intérêt du groupe
 - **La taille du groupe et la langue.** Sur le bastion bondé, un petit groupe fait une vraie différence.
 - **Le point de rendez-vous.** La plupart partent de la colonne de la Sainte-Trinité, devant l'église Matthias.
 
-Un guide a aussi du sens pour une partie précise de la colline. Sous terre, par exemple, il en faut un de toute façon : GetYourGuide propose des [visites guidées des grottes sous la colline du Château](https://www.getyourguide.com/buda-castle-caves-l158583/?partner_id=0M4BUCG&utm_medium=travel_agent), avec avis.
+Un guide a aussi du sens pour une partie précise de la colline. Sous terre, par exemple, il en faut un de toute façon : GetYourGuide propose des [visites guidées des grottes sous la colline du Château](https://www.getyourguide.com/buda-castle-caves-l158583/?partner_id=0M4BUCG&utm_medium=travel_agent), avec avis (lien partenaire : nous pouvons toucher une commission).
 
 ---
 
@@ -161,6 +161,6 @@ Certaines oui, d'autres non. Lisez la description ; le billet de l'église seul
 
 ## À votre façon
 
-25 arrêts, environ deux heures d'histoires, toute la colline de la porte de Vienne à la vue sur le pont aux Chaînes — au rythme que vous choisissez.
+25 arrêts, environ deux heures d'histoires, toute la colline de la porte de Vienne à la vue sur le pont des Chaînes — au rythme que vous choisissez.
 
 [Acheter l'audioguide du château de Buda — 9,99 €](#audio)

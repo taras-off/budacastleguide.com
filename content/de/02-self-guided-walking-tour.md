@@ -132,12 +132,12 @@ Eine Führung ist die bessere Wahl, wenn Sie gern Fragen stellen oder jemand die
 
 ## So nutzen Sie die App
 
-1. **Kaufen Sie den Guide** auf dieser Seite. Innerhalb weniger Minuten bekommen Sie eine E-Mail mit der Aktivierungsanleitung.
-2. **Installieren Sie die TouringBee-App** auf iOS oder Android und aktivieren Sie die Tour.
+1. **Kaufen Sie den Guide** auf dieser Seite. Das Buchungsformular fragt nach einem Datum und zeigt einen „Treffpunkt“: Dort wartet kein Guide auf Sie, es ist einfach der Startpunkt des Rundgangs. Die Aktivierungs-E-Mail kommt innerhalb weniger Minuten.
+2. **Installieren Sie die TouringBee-App** aus dem [App Store](https://apps.apple.com/app/id1415705651) oder von [Google Play](https://play.google.com/store/apps/details?id=com.ae.touringbee&hl=de) und aktivieren Sie die Tour.
 3. **Laden Sie die Tour im WLAN herunter**, bevor Sie losgehen. Danach funktionieren Karte, GPS und Audio ohne Verbindung.
 4. **Am Wiener Tor** öffnen Sie die Tour und starten die erste Station. Die Karte zeigt den Weg zur nächsten.
 
-Handy laden, Ohrhörer einstecken – fertig.
+Handy laden, Kopfhörer einpacken – fertig. E-Mail nicht gefunden? Suchen Sie Ihre Bestellung auf der [TouringBee-Aktivierungsseite](https://touringbee.com/booking) oder schreiben Sie dem [TouringBee-Support](https://touringbee.com/help/).
 
 ---
 
