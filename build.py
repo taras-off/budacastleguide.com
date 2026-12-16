@@ -355,7 +355,6 @@ def head(lang, slug, title, desc, jsonld, langs_avail, og_type='article', noinde
 <html lang="{lang}">
 <head>
 <meta charset="utf-8">
-<script>window.zaraz&&zaraz.set&&zaraz.set('__zarazConsentLanguage','{lang}');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
@@ -376,7 +375,7 @@ def head(lang, slug, title, desc, jsonld, langs_avail, og_type='article', noinde
 <link rel="preload" as="image" href="/img/{HERO[1]}" media="(min-width:768px)">
 <style>{CSS}</style>
 <script type="application/ld+json">{jsonld}</script>
-</head>
+<script>window.zaraz&&zaraz.set&&zaraz.set('__zarazConsentLanguage','{lang}');</script></head>
 <body>
 '''
 
@@ -550,9 +549,9 @@ def legal_pages():
             page = L[key]; fn = 'privacy-policy.html' if key == 'privacy' else 'affiliate-disclosure.html'
             url = BASE + f'{pre}/{fn[:-5]}'
             lp = {l: ('' if l == 'en' else '/' + l) + '/' + fn[:-5] for l in LANGS}
-            out = f'''<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><script>window.zaraz&&zaraz.set&&zaraz.set('__zarazConsentLanguage','{lang}');</script><meta name="viewport" content="width=device-width, initial-scale=1">
+            out = f'''<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(page["title"])} | {SITE_NAME}</title><meta name="description" content="{html.escape(page["title"])}"><link rel="canonical" href="{url}">
-<link rel="icon" href="/favicon.ico" sizes="any"><style>{CSS}</style></head><body>
+<link rel="icon" href="/favicon.ico" sizes="any"><style>{CSS}</style><script>window.zaraz&&zaraz.set&&zaraz.set('__zarazConsentLanguage','{lang}');</script></head><body>
 {header(lang, "", MENU[lang], lp)}<main id="main"><div class="arthero"><div class="wrap"><h1>{html.escape(page["title"])}</h1></div></div><div class="wrap prose">{page["html"]}</div></main>{footer(lang)}</body></html>'''
             write(f'{pre}/{fn}', out)
 
@@ -598,7 +597,7 @@ def main():
     t = T['en']
     for l in LANGS:
         tl = T[l]; root = path_for(l, '')
-        write(('/404.html' if l == 'en' else f'/{l}/404.html'), f'''<!DOCTYPE html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{tl["nf_title"]}</title><meta name="robots" content="noindex"><style>{CSS}</style></head><body>{header(l, "", MENU[l])}<main id="main"><div class="wrap prose"><h1>{tl["nf_title"]}</h1><p>{tl["nf_p"]} <a href="{root}">{SITE_NAME}</a></p></div></main>{footer(l)}</body></html>''')
+        write(('/404.html' if l == 'en' else f'/{l}/404.html'), f'''<!DOCTYPE html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{tl["nf_title"]}</title><meta name="robots" content="noindex"><style>{CSS}</style><script>window.zaraz&&zaraz.set&&zaraz.set('__zarazConsentLanguage','{l}');</script></head><body>{header(l, "", MENU[l])}<main id="main"><div class="wrap prose"><h1>{tl["nf_title"]}</h1><p>{tl["nf_p"]} <a href="{root}">{SITE_NAME}</a></p></div></main>{footer(l)}</body></html>''')
     # sitemap
     urls = []
     for lang, arts in arts_by_lang.items():
