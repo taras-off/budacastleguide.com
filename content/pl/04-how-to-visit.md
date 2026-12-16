@@ -114,7 +114,7 @@ Zamek stoi przy budzińskim końcu Mostu Łańcuchowego, więc naturalnie łącz
 - **Parlamentem**: po drugiej stronie rzeki; tramwaj 19 lub 41 pod zamkiem, po stronie Pesztu tramwaj 2.
 - **Wieczornym rejsem po Dunaju**, po dniu na wzgórzu.
 
-Jeśli chcesz tego samego formatu po stronie Pesztu, TouringBee ma też spacer po Budapeszcie; prowadzą do niego karty na [stronie głównej](/).
+Na stronę Pesztu w tym samym formacie jest nasz [spacer po Budapeszcie](https://touringbee.com/pl/product/wycieczka-piesza-po-budapeszcie/): 30 punktów, około trzech godzin audio, 9,99 €.
 
 ---
 

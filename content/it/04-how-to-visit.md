@@ -114,7 +114,7 @@ Il castello sta all'estremità di Buda del Ponte delle Catene, quindi si abbina 
 - **Il Parlamento**: dall'altra parte del fiume; tram 19 o 41 sotto il castello e tram 2 sul lato di Pest.
 - **Una crociera serale sul Danubio**, dopo una giornata sulla collina.
 
-Se vuoi lo stesso formato sul lato di Pest, TouringBee ha anche una passeggiata per Budapest; le schede della [home page](/) ti ci portano.
+Per il lato di Pest nello stesso formato c'è la nostra [passeggiata per Budapest](https://touringbee.com/product/tour-a-piedi-di-budapest/): 30 tappe, circa tre ore di audio, 9,99 €.
 
 ---
 

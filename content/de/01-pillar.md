@@ -105,6 +105,8 @@ Studierende, Senioren und Kinder zahlen fast überall weniger, Kinder unter sech
 
 Wer sagt, die Burg sei „in einer Stunde erledigt“, hat den Kirchplatz und die Bastei gesehen. Der Hügel belohnt ein langsameres Tempo: Die Gassen im Norden, die mittelalterlichen Torbögen und der Blick von der Palastterrasse verdienen je eine halbe Stunde. Unser Audioguide hat rund zwei Stunden Geschichten; mit Pausen, Kaffee und der Kirche von innen sollten Sie einen halben Tag einplanen. Einen Beispielplan finden Sie auf der Seite [Budaer Burg besuchen](/how-to-visit-buda-castle/).
 
+Sie haben einen ganzen Tag? Vormittags der Burgberg, nach dem Mittagessen hinüber nach Pest mit unserem zweiten Guide, dem [Stadtrundgang durch Budapest](https://touringbee.com/de/product/stadtrundgang-durch-budapest/): 30 Stationen vorbei an Parlament, Basilika und Boulevards, rund drei Stunden Audio, 9,99 €.
+
 ---
 
 ## Wann Sie kommen sollten

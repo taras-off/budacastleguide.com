@@ -114,8 +114,6 @@ Le château se trouve au bout du pont des Chaînes côté Buda ; il se combine 
 - **Le Parlement** : de l'autre côté du fleuve ; trams 19 ou 41 au pied du château, tram 2 côté Pest.
 - **Une croisière sur le Danube le soir**, après une journée sur la colline.
 
-Si vous voulez le même format côté Pest, TouringBee propose aussi une balade dans Budapest ; les cartes de la [page d'accueil](/) y mènent.
-
 ---
 
 ## Avec des enfants

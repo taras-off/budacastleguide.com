@@ -114,7 +114,7 @@ The castle sits at the Buda end of the Chain Bridge, so it fits naturally with:
 - **The Parliament**: across the river; tram 19 or 41 from below the castle and tram 2 on the Pest side.
 - **A Danube cruise in the evening**, after a day on the hill.
 
-If you want the same self-guided format on the Pest side, TouringBee also has a Budapest city walk; the cards on the [home page](/) link to it.
+For the Pest side in the same format, take our [Budapest city walk](https://touringbee.com/product/budapest-city-tour/): 30 stops, about three hours of audio, €9.99.
 
 ---
 

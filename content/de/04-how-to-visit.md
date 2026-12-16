@@ -114,7 +114,7 @@ Die Burg liegt am Budaer Ende der Kettenbrücke und passt deshalb gut zu:
 - **Parlament**: auf der anderen Flussseite; Straßenbahn 19 oder 41 unterhalb der Burg, auf der Pester Seite die Linie 2.
 - **Eine abendliche Donaurundfahrt** nach einem Tag auf dem Hügel.
 
-Wenn Sie dasselbe Format auf der Pester Seite möchten: TouringBee hat auch einen Stadtrundgang durch Budapest; die Karten auf der [Startseite](/) führen dorthin.
+Für die Pester Seite im selben Format gibt es unseren [Stadtrundgang durch Budapest](https://touringbee.com/de/product/stadtrundgang-durch-budapest/): 30 Stationen, rund drei Stunden Audio, 9,99 €.
 
 ---
 

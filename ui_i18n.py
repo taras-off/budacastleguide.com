@@ -83,14 +83,15 @@ MENU_EXTRA['ru'] = {'buda-castle-self-guided-walking-tour': 'Аудиопрог�
 # ---------------------------------------------------------------- ES FR DE IT PL
 TB_X = {
  'budapest': {'es': 'https://touringbee.com/es/product/recorrido-a-pie-por-budapest/', 'de': 'https://touringbee.com/de/product/stadtrundgang-durch-budapest/',
-              'it': 'https://touringbee.com/product/tour-a-piedi-di-budapest/', 'fr': 'https://touringbee.com/product/budapest-city-tour/', 'pl': 'https://touringbee.com/product/budapest-city-tour/'},
+              'it': 'https://touringbee.com/product/tour-a-piedi-di-budapest/', 'fr': None, 'pl': 'https://touringbee.com/pl/product/wycieczka-piesza-po-budapeszcie/'},
  'vienna': {'es': 'https://touringbee.com/es/product/vienna-sightseeing-tour-es/', 'fr': 'https://touringbee.com/fr/product/vienna-sightseeing-tour-fr/',
             'de': 'https://touringbee.com/de/product/vienna-sightseeing-tour-de/', 'it': 'https://touringbee.com/product/vienna-sightseeing-tour-it/', 'pl': 'https://touringbee.com/pl/product/vienna-sightseeing-tour-pl/'},
  'prague': {'es': 'https://touringbee.com/es/product/prague-castle-audio-guide-es/', 'fr': 'https://touringbee.com/fr/product/chateau-de-prague-audioguide/',
             'de': 'https://touringbee.com/de/product/audioguide-prager-burg/', 'it': 'https://touringbee.com/product/prague-castle-audio-guide-it/', 'pl': 'https://touringbee.com/pl/product/prague-castle-audio-guide-pl/'},
 }
 def _mt(l, names, descs):
-    return [(names[0], descs[0], TB_X['budapest'][l], 'parliament-view-800.webp'), (names[1], descs[1], TB_X['vienna'][l], 'vienna-tb-800.webp'), (names[2], descs[2], TB_X['prague'][l], 'prague-tb-800.webp')]
+    out = [(names[0], descs[0], TB_X['budapest'][l], 'parliament-view-800.webp'), (names[1], descs[1], TB_X['vienna'][l], 'vienna-tb-800.webp'), (names[2], descs[2], TB_X['prague'][l], 'prague-tb-800.webp')]
+    return [x for x in out if x[2]]
 def _pa(l, card, caves, hotels, btns):
     return [('Tiqets', card[0], card[1], TIQ_CHURCH_L.format(l=l), 'matthias-church-roof-800.webp', btns[0]),
             ('GetYourGuide', caves[0], caves[1], GYG_CAVES_L.format(l=l), 'hospital-rock-720.webp', btns[1]),

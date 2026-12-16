@@ -114,7 +114,7 @@ El castillo está en el extremo de Buda del Puente de las Cadenas, así que enca
 - **El Parlamento**: al otro lado del río; tranvía 19 o 41 bajo el castillo y tranvía 2 en Pest.
 - **Un crucero por el Danubio al anochecer**, después de un día en la colina.
 
-Si quieres el mismo formato en el lado de Pest, TouringBee tiene también un paseo por Budapest; las tarjetas de la [página de inicio](/) te llevan a él.
+Para el lado de Pest en el mismo formato tienes nuestro [paseo por Budapest](https://touringbee.com/es/product/recorrido-a-pie-por-budapest/): 30 paradas, unas tres horas de audio, 9,99 €.
 
 ---
 

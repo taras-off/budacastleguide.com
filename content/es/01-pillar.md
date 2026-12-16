@@ -105,6 +105,8 @@ Estudiantes, jubilados y niños pagan menos casi en todas partes, y los menores 
 
 Quien dice que el castillo «se ve en una hora» ha visto la plaza de la iglesia y el bastión. La colina pide calma: las calles del norte, los portales medievales y la vista desde la terraza del palacio se merecen media hora cada uno. Nuestra audioguía tiene unas dos horas de historias; con paradas, café y la iglesia por dentro, cuenta con media jornada. En la página de [cómo visitarlo](/how-to-visit-buda-castle/) tienes un horario de ejemplo.
 
+¿Tienes el día entero? Dedica la mañana a la colina y, después de comer, cruza a Pest con nuestra segunda guía, el [paseo por Budapest](https://touringbee.com/es/product/recorrido-a-pie-por-budapest/): 30 paradas por el Parlamento, la basílica y los bulevares, unas tres horas de audio, 9,99 €.
+
 ---
 
 ## Cuándo ir

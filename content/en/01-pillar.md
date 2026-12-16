@@ -105,6 +105,8 @@ Students, pensioners and children get reduced prices almost everywhere, and chil
 
 Most people who say Buda Castle "takes an hour" have seen the square in front of the church and the bastion. The hill rewards a slower pace: the northern streets, the medieval doorways and the view from the palace terrace each need their own half hour. Our audio guide has about two hours of stories; with stops, coffee and Matthias Church inside, plan on a half day. The [how to visit page](/how-to-visit-buda-castle/) gives a sample timetable.
 
+Have a whole day? Spend the morning on the hill and cross to Pest after lunch with our second guide, the [Budapest city walk](https://touringbee.com/product/budapest-city-tour/): 30 stops past the Parliament, the Basilica and the boulevards, about three hours of audio, €9.99.
+
 ---
 
 ## When to visit

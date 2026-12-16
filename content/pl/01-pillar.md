@@ -105,6 +105,8 @@ Studenci, seniorzy i dzieci prawie wszędzie płacą mniej, a dzieci poniżej sz
 
 Kto mówi, że zamek „zwiedza się w godzinę”, widział plac przy kościele i basztę. Wzgórze lubi wolniejsze tempo: uliczki na północy, średniowieczne portale i widok z tarasu pałacu zasługują na pół godziny każde. Nasz audioprzewodnik ma około dwóch godzin historii; z przystankami, kawą i kościołem w środku licz pół dnia. Przykładowy plan godzinowy jest na stronie [jak zwiedzać Zamek w Budzie](/how-to-visit-buda-castle/).
 
+Masz cały dzień? Rano wzgórze, a po obiedzie przejdź do Pesztu z naszym drugim przewodnikiem, [spacerem po Budapeszcie](https://touringbee.com/pl/product/wycieczka-piesza-po-budapeszcie/): 30 punktów obok Parlamentu, bazyliki i bulwarów, około trzech godzin audio, 9,99 €.
+
 ---
 
 ## Kiedy przyjść
