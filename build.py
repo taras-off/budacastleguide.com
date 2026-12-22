@@ -8,7 +8,7 @@ Rebuild:  python3 build.py
 Only languages present in content/ are published; the language switcher, hreflang
 and sitemap list only those, so we never link to an unpublished page.
 """
-import re, os, json, glob, html, datetime
+import re, os, json, glob, html, datetime, sys
 import markdown
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -620,3 +620,6 @@ def main():
 
 if __name__ == '__main__':
     main()
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    import bokun_links                 # links to our other guides open the Bókun window (22 Dec 2026)
+    bokun_links.run(PUB)
